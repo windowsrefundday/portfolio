@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Projects by Joel Manuel.">
+    <title>Projects - Joel Manuel</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-page="projects">
+    <div class="frame" aria-hidden="true">
+      <span class="corner top-left"></span>
+      <span class="corner top-right"></span>
+      <span class="corner bottom-left"></span>
+      <span class="corner bottom-right"></span>
+    </div>
+    <div class="glitch-layer" aria-hidden="true">
+      <img class="glitch glitch-wide" src="assets/glitch-wide.png" alt="">
+      <img class="glitch glitch-vertical" src="assets/glitch-vertical.png" alt="">
+      <img class="glitch glitch-stamp" src="assets/glitch-stamp.png" alt="">
+      <img class="glitch glitch-chaos" src="assets/glitch-chaos.png" alt="">
+      <img class="glitch glitch-rupture" src="assets/glitch-rupture.png" alt="">
+    </div>
+
+    <header class="site-header">
+      <div class="brand-group">
+        <a class="brand" href="index.html" aria-label="Joel Manuel home">JM // 02</a>
+        <div class="header-camera" data-security-camera aria-label="Cursor-tracking security camera model">
+          <div class="camera-bubble" data-camera-bubble role="status" aria-live="polite"></div>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="home">About</a>
+        <a href="projects.html" data-nav="projects">Projects</a>
+        <a href="resume.html" data-nav="resume">Resume</a>
+        <a href="contact.html" data-nav="contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page-shell split-page">
+      <aside class="index-rail">
+        <h1>Projects</h1>
+        <p>[ Section 02 ]</p>
+        <p>Selected builds and proof of implementation.</p>
+        <div class="rail-block">
+          <span>Filter</span>
+          <b>All Projects [02]</b>
+          <small>Systems</small>
+          <small>Platforms</small>
+        </div>
+      </aside>
+
+      <section class="project-board" aria-label="Project list">
+        <article class="project-row featured">
+          <div class="project-number">
+            <span>01</span>
+            <p>Jul 2025 - Present</p>
+          </div>
+          <div class="project-main">
+            <div class="project-title-line">
+              <h2>MatterHub</h2>
+            </div>
+            <div class="tags">
+              <span>AI</span><span>IoT</span><span>Privacy</span><span>Local-first</span>
+            </div>
+            <p class="project-lede">AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC.</p>
+            <ul class="arrow-list">
+              <li><b>Local-first architecture</b> Core smart-home interactions stay close to the home network.</li>
+              <li><b>Home Assistant APIs</b> Device discovery, states, services, and automations through one surface.</li>
+              <li><b>Web OS UI</b> Operating-system-style interface for real-time smart-home control.</li>
+              <li><b>AI assistant</b> Exploring voice interaction and agent-based automation.</li>
+            </ul>
+          </div>
+          <figure class="system-diagram" aria-label="MatterHub system diagram">
+            <img src="assets/matterhub-diagram.png" alt="MatterHub system diagram showing Home Assistant APIs, Raspberry Pi Kiosk, Local AI Assistant, and Web OS UI">
+          </figure>
+        </article>
+
+        <article class="project-row">
+          <div class="project-number">
+            <span>02</span>
+            <p>Aug 2025 - Feb 2026</p>
+          </div>
+          <div class="project-main">
+            <div class="project-title-line">
+              <h2 class="variant-title">
+                <a href="https://mendele.vercel.app/opportunities" target="_blank" rel="noreferrer">Networkly</a>
+                <span>/</span>
+                <a href="https://zupreo.vercel.app/landing.html" target="_blank" rel="noreferrer">Zupreo</a>
+              </h2>
+            </div>
+            <div class="tags">
+              <span>Full-stack</span><span>AI</span><span>Cloud</span><span>Product Development</span>
+            </div>
+            <p class="project-lede">One product family with two branded versions: Networkly for the opportunities layer, Zupreo for the landing experience.</p>
+            <ul class="arrow-list">
+              <li><b>Zupreo landing</b> Find internships, research, and competitions matched to you.</li>
+              <li><b>Networkly opportunities</b> AI-powered networking, opportunity discovery, and career guidance.</li>
+              <li><b>Cloud experience</b> Worked with Google Cloud services and database-related development.</li>
+            </ul>
+          </div>
+          <div class="platform-panel" aria-label="Networkly and Zupreo interface abstraction">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="feed">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <svg aria-hidden="true" style="position:absolute;width:0;height:0;pointer-events:none">
+      <defs>
+        <filter id="liquid-glass-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.05 0.05" numOctaves="1" seed="1" result="turbulence"/>
+          <feGaussianBlur in="turbulence" stdDeviation="2" result="blurredNoise"/>
+          <feDisplacementMap in="SourceGraphic" in2="blurredNoise" scale="70" xChannelSelector="R" yChannelSelector="B" result="displaced"/>
+          <feGaussianBlur in="displaced" stdDeviation="4" result="finalBlur"/>
+          <feComposite in="finalBlur" in2="finalBlur" operator="over"/>
+        </filter>
+      </defs>
+    </svg>
+    <script src="script.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.164.1/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.164.1/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="security-camera.js"></script>
+    <script src="camera-dialogue.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Resume for Joel Manuel.">
+    <title>Resume - Joel Manuel</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-page="resume">
+    <div class="frame" aria-hidden="true">
+      <span class="corner top-left"></span>
+      <span class="corner top-right"></span>
+      <span class="corner bottom-left"></span>
+      <span class="corner bottom-right"></span>
+    </div>
+    <div class="glitch-layer" aria-hidden="true">
+      <img class="glitch glitch-wide" src="assets/glitch-wide.png" alt="">
+      <img class="glitch glitch-vertical" src="assets/glitch-vertical.png" alt="">
+      <img class="glitch glitch-stamp" src="assets/glitch-stamp.png" alt="">
+      <img class="glitch glitch-chaos" src="assets/glitch-chaos.png" alt="">
+      <img class="glitch glitch-rupture" src="assets/glitch-rupture.png" alt="">
+    </div>
+
+    <header class="site-header">
+      <div class="brand-group">
+        <a class="brand" href="index.html" aria-label="Joel Manuel home">JM // 03</a>
+        <div class="header-camera" data-security-camera aria-label="Cursor-tracking security camera model">
+          <div class="camera-bubble" data-camera-bubble role="status" aria-live="polite"></div>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="home">About</a>
+        <a href="projects.html" data-nav="projects">Projects</a>
+        <a href="resume.html" data-nav="resume">Resume</a>
+        <a href="contact.html" data-nav="contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page-shell resume-layout">
+      <aside class="index-rail">
+        <h1>Resume</h1>
+        <ol class="toc">
+          <li>Index</li>
+          <li>Education</li>
+          <li>Experience</li>
+          <li>Awards</li>
+          <li>Certifications</li>
+          <li>Activities</li>
+          <li>Skills</li>
+        </ol>
+        <a class="small-download" href="assets/joel-resume.pdf" target="_blank" rel="noreferrer">Download resume ↗</a>
+      </aside>
+
+      <section class="resume-index">
+        <div class="section-heading">
+          <div>
+            <h2>Resume Index</h2>
+            <p>A structured summary of education, experience, achievements, and skills.</p>
+          </div>
+          <a class="action-button" href="assets/joel-resume.pdf" target="_blank" rel="noreferrer">
+            <span class="icon document"></span>Full PDF<span class="arrow">↗</span>
+          </a>
+        </div>
+
+        <article class="resume-row">
+          <span class="row-number">01</span>
+          <div><h3>Education</h3><p>Enloe High School</p></div>
+          <div><p>Aug 2024 - Jun 2028</p><p>Sophomore student focused on technology, entrepreneurship, and problem solving.</p></div>
+        </article>
+        <article class="resume-row">
+          <span class="row-number">02</span>
+          <div><h3>Experience</h3><p>Master Chang Martial Arts</p></div>
+          <div><p>Jun 2024 - Present</p><p>Lead and mentor younger students, assist instructors, and coordinate class operations.</p></div>
+        </article>
+        <article class="resume-row">
+          <span class="row-number">03</span>
+          <div><h3>Awards</h3><p>FBLA / DECA</p></div>
+          <div>
+            <ul>
+              <li>FBLA National Champion, Computer Problem Solving</li>
+              <li>1st Place, Exploring Technology - FBLA NC</li>
+              <li>4th Place, Data Science & AI - FBLA NC</li>
+              <li>American Marketing Association Award - DECA Food Marketing Series</li>
+            </ul>
+          </div>
+        </article>
+        <article class="resume-row">
+          <span class="row-number">04</span>
+          <div><h3>Certifications</h3><p>Python Institute</p></div>
+          <div><p>May 2025</p><p>PCEP - Certified Entry-Level Python Programmer.</p></div>
+        </article>
+        <article class="resume-row">
+          <span class="row-number">05</span>
+          <div><h3>Activities</h3><p>TSA, FBLA, DECA</p></div>
+          <div><p>Current competitor in Drone/UAV and Audio Podcasting events; active in technology and business competitions.</p></div>
+        </article>
+        <article class="resume-row">
+          <span class="row-number">06</span>
+          <div><h3>Skills</h3><p>Technical systems</p></div>
+          <div class="skill-grid">
+            <span>Python</span><span>API Integration</span><span>Web-Based Systems</span><span>Smart Home Systems</span>
+            <span>Raspberry Pi</span><span>Home Assistant</span><span>Google Cloud</span><span>Databases</span>
+            <span>AI Concepts</span><span>Machine Learning Concepts</span><span>OpenCV</span><span>Leadership</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <svg aria-hidden="true" style="position:absolute;width:0;height:0;pointer-events:none">
+      <defs>
+        <filter id="liquid-glass-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.05 0.05" numOctaves="1" seed="1" result="turbulence"/>
+          <feGaussianBlur in="turbulence" stdDeviation="2" result="blurredNoise"/>
+          <feDisplacementMap in="SourceGraphic" in2="blurredNoise" scale="70" xChannelSelector="R" yChannelSelector="B" result="displaced"/>
+          <feGaussianBlur in="displaced" stdDeviation="4" result="finalBlur"/>
+          <feComposite in="finalBlur" in2="finalBlur" operator="over"/>
+        </filter>
+      </defs>
+    </svg>
+    <script src="script.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.164.1/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.164.1/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="security-camera.js"></script>
+    <script src="camera-dialogue.js" defer></script>
+  </body>
+</html>
