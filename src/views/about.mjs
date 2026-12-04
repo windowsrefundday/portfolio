@@ -33,7 +33,7 @@ export function about(projects) {
         <div><p class="meta">Leadership</p><h3>Founder &amp; President, AITC</h3><p>Enloe’s AI and Technology Innovation Club. Students build websites, apps, and automations, and the club is now entering hackathons and training members to win them.</p></div>
         <div><p class="meta">Recognition</p><h3>2nd nationally, FBLA</h3><p>Computer Problem Solving, 2025. Also placed at NC FBLA, TSA, and DECA.</p></div>
         <div><p class="meta">AI development</p><h3>Building with AI since 2023</h3><p>Daily work with Claude Code and Codex, plus ${link("pi-antigravity-auth", "https://github.com/windowsrefundday/pi-antigravity-auth")}, an extension for the Pi coding agent.</p></div>
-        <div><p class="meta">Community</p><h3>${link("Future Scholars Association", "https://fsa-sand.vercel.app/")}</h3><p>Helped build the website for a student-run 501(c)(3) that connects donors and volunteers with Title I classrooms in Wake County.</p></div>
+        <div><p class="meta">Community</p><h3>${link("Future Scholars Association", "https://fsa-sand.vercel.app/")}</h3><p>Helped build the website for a student-run <mark class="callout">501(c)(3)</mark> that connects donors and volunteers with Title I classrooms in Wake County.</p></div>
         <div><p class="meta">Certification</p><h3>PCEP, Python Institute</h3><p>Certified Entry-Level Python Programmer, May 2025.</p></div>
         <div><p class="meta">Current build</p><h3>${link("MatterHub", "projects.html#matterhub")}</h3><p>AI smart home system and Raspberry Pi kiosk platform integrating Home Assistant APIs.</p></div>
       </div>

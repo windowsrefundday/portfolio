@@ -86,6 +86,7 @@
   margin-top: clamp(1.5rem, 2.7vw, 3rem);
 }
 .highlights h3 { margin-block: .35rem .55rem; }
+.callout { background: var(--text); color: var(--on-filled); font-weight: 700; padding: .05em .4em; border-radius: .3em; white-space: nowrap; }
 .highlights > div > p:last-child, .project-index-row > p { color: var(--secondary); max-width: 64ch; }
 .project-index { margin-top: 1.2rem; }
 .project-index-row {
