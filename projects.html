@@ -73,8 +73,8 @@
           <div class="inline-title"><h2>Horizon in one HTML file</h2></div>
         </div>
         <div class="detail-copy">
-          <p class="project-summary">A build pipeline that bundles the Horizon web port into one file.</p>
-          <p>I built the packaging and rebuild scripts around upstream Horizon and horizon-web. The standard build uses Rust compiled to WebAssembly, WebGPU rendering, and Web Workers.</p><p>I also built a threadless offline variant using JavaScript Promise Integration (JSPI). In a Nov. 30 test, it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB.</p>
+          <p class="project-summary">Packaged the Rust-based Horizon Minecraft client, run in the browser with WebAssembly and WebGPU, into a single self-contained HTML file.</p>
+          <p>Horizon is an upstream Rust rewrite of the latest Minecraft Java client, and horizon-web is a fork that compiles it to WebAssembly with WebGPU rendering and Web Workers. I wrote the packaging and rebuild scripts that bundle the build and its resources into one HTML file of about 94 MiB, and update it with a single command. It does not include any game data, so you build it from your own copy of Minecraft.</p><p>I also built a threadless offline variant that needs no special server headers, using JavaScript Promise Integration (JSPI). It opens with a double-click. In a Nov. 30 test it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB.</p>
 
         </div>
         <div class="project-resources">
