@@ -1766,3 +1766,244 @@ textarea:focus {
     display: none;
   }
 }
+
+.project-jumps {
+  font-family: var(--mono);
+  font-size: 14px;
+  margin-top: 32px;
+  padding-top: 18px;
+}
+
+.project-jumps a,
+.toc a {
+  width: fit-content;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.22em;
+}
+
+.project-jumps a:hover,
+.toc a:hover {
+  text-decoration-color: currentColor;
+}
+
+.project-row:target,
+.resume-row:target {
+  border-bottom-color: var(--ink);
+}
+
+.project-row-detail .project-main h2 {
+  font-size: clamp(36px, 4.6vw, 72px);
+  overflow-wrap: anywhere;
+}
+
+.project-row-detail .project-main > p:not(.project-lede) {
+  max-width: 63ch;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 18px;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.project-figure {
+  align-self: center;
+  margin: 0;
+  min-width: 0;
+}
+
+.project-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-figure figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.hint-preview,
+.build-preview {
+  border: 1px solid var(--rule-strong);
+  background: var(--paper-deep);
+}
+
+.hint-toolbar,
+.hint-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 14px;
+}
+
+.hint-toolbar {
+  border-bottom: 1px solid var(--rule);
+  font-size: 13px;
+}
+
+.hint-controls {
+  align-items: center;
+  min-height: 105px;
+}
+
+.hint-controls kbd {
+  padding: 3px 6px;
+  margin-right: 4px;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.build-preview {
+  padding: 18px;
+}
+
+.build-preview > p {
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+
+.build-preview ol {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.build-preview li {
+  padding: 9px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.build-preview li span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.resume-entries {
+  display: grid;
+  gap: 15px;
+}
+
+.resume-entries h4 {
+  margin: 0 0 4px;
+  font-size: 1em;
+}
+
+.resume-entries h4 span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.88em;
+  font-weight: 400;
+}
+
+.resume-projects a,
+.resume-index .section-heading p a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+@media (min-width: 1101px) {
+  .project-row {
+    grid-template-columns: minmax(84px, 0.31fr) minmax(0, 1fr) minmax(0, 0.95fr);
+    gap: clamp(18px, 2.2vw, 34px);
+  }
+
+  .project-main h2 {
+    font-size: clamp(38px, 4.6vw, 84px);
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 760px) {
+  .project-row-detail .project-main h2 {
+    font-size: clamp(29px, 9vw, 44px);
+  }
+
+  .project-jumps {
+    gap: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+@page {
+  size: letter;
+  margin: 0.52in 0.62in;
+}
+
+@media print {
+  html,
+  body {
+    color: #11110f;
+    background: #fff;
+  }
+
+  body[data-page="resume"] {
+    font: 9.5pt/1.28 var(--sans);
+  }
+
+  body[data-page="resume"] :is(.site-header, .frame, .glitch-layer, .index-rail, .row-number, .action-button) {
+    display: none;
+  }
+
+  body[data-page="resume"] :is(.page-shell, .resume-index, .resume-row, .section-heading) {
+    display: block;
+    margin: 0;
+    padding: 0;
+    width: auto;
+    min-height: 0;
+  }
+
+  body[data-page="resume"] .section-heading {
+    padding-bottom: 8pt;
+  }
+
+  body[data-page="resume"] .section-heading h2 {
+    color: inherit;
+    font-size: 26pt;
+    margin: 0 0 4pt;
+  }
+
+  body[data-page="resume"] .section-heading p {
+    margin: 0;
+    font: inherit;
+  }
+
+  body[data-page="resume"] .resume-row {
+    padding: 6pt 0;
+    break-inside: avoid;
+  }
+
+  body[data-page="resume"] .resume-row h3 {
+    font-size: 10pt;
+    margin: 0 0 3pt;
+  }
+
+  body[data-page="resume"] .resume-row :is(p, ul, h4) {
+    color: inherit;
+    font-size: inherit;
+  }
+
+  body[data-page="resume"] .resume-row ul {
+    padding-inline-start: 13pt;
+  }
+
+  body[data-page="resume"] .resume-entries {
+    gap: 5pt;
+  }
+
+  body[data-page="resume"] .resume-entries h4 span {
+    display: inline;
+    margin-left: 4pt;
+  }
+
+  body[data-page="resume"] .skill-grid span {
+    font: inherit;
+    text-transform: none;
+    padding: 1pt 4pt;
+  }
+}

@@ -42,16 +42,17 @@
         <h1>Projects</h1>
         <p>[ Section 02 ]</p>
         <p>Selected builds and proof of implementation.</p>
-        <div class="rail-block">
-          <span>Filter</span>
-          <b>All Projects [02]</b>
-          <small>Systems</small>
-          <small>Platforms</small>
-        </div>
+        <nav class="rail-block project-jumps" aria-label="Jump to project">
+          <a href="#matterhub">MatterHub</a>
+          <a href="#networkly">Networkly / Zupreo</a>
+          <a href="#opencat">OpenCat</a>
+          <a href="#horizon">Horizon in one HTML file</a>
+          <a href="#edge-remover">Microsoft Edge Remover</a>
+        </nav>
       </aside>
 
       <section class="project-board" aria-label="Project list">
-        <article class="project-row featured">
+        <article class="project-row featured" id="matterhub">
           <div class="project-number">
             <span>01</span>
             <p>Jul 2025 - Present</p>
@@ -76,7 +77,7 @@
           </figure>
         </article>
 
-        <article class="project-row">
+        <article class="project-row" id="networkly">
           <div class="project-number">
             <span>02</span>
             <p>Aug 2025 - Feb 2026</p>
@@ -105,6 +106,79 @@
               <span></span><span></span><span></span>
             </div>
           </div>
+        </article>
+        <article class="project-row project-row-detail" id="opencat">
+          <div class="project-number">
+            <span aria-hidden="true">03</span>
+            <p>2026</p>
+          </div>
+          <div class="project-main">
+            <h2>OpenCat</h2>
+            <p class="project-lede">Navigate macOS apps with the keyboard.</p>
+            <p>OpenCat reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.</p>
+            <div class="tags" aria-label="Technologies">
+              <span>Swift 6</span><span>AppKit</span><span>ApplicationServices</span>
+            </div>
+          </div>
+          <figure class="project-figure">
+            <div class="hint-preview" aria-hidden="true">
+              <div class="hint-toolbar"><span>File</span><span>Edit</span><span>View</span></div>
+              <div class="hint-controls">
+                <span><kbd>A</kbd> Open</span>
+                <span><kbd>S</kbd> Search</span>
+                <span><kbd>DF</kbd> Share</span>
+              </div>
+            </div>
+            <figcaption>Illustration of OpenCat’s keyboard hints.</figcaption>
+          </figure>
+        </article>
+
+        <article class="project-row project-row-detail" id="horizon">
+          <div class="project-number">
+            <span aria-hidden="true">04</span>
+            <p>Nov 2026</p>
+          </div>
+          <div class="project-main">
+            <h2>Horizon in one HTML file</h2>
+            <p class="project-lede">A build pipeline that bundles the Horizon web port into one file.</p>
+            <p>I built the packaging and rebuild scripts around upstream Horizon and horizon-web. The standard build uses Rust compiled to WebAssembly, WebGPU rendering, and Web Workers.</p>
+            <p>I also built a threadless offline variant using JavaScript Promise Integration (JSPI). In a Nov. 30 test, it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB.</p>
+            <div class="tags" aria-label="Technologies">
+              <span>Rust</span><span>WebAssembly</span><span>WebGPU</span><span>Web Workers</span><span>JSPI</span><span>IndexedDB</span>
+            </div>
+            <a class="project-link" href="https://github.com/windowsrefundday/horizon-single-html">Source and build notes</a>
+          </div>
+          <figure class="project-figure">
+            <div class="build-preview">
+              <p>Offline build</p>
+              <ol>
+                <li>Horizon web client <span>Rust → WebAssembly</span></li>
+                <li>Browser runtime <span>WebGPU + JSPI</span></li>
+                <li>Local HTML file <span>World saves in IndexedDB</span></li>
+              </ol>
+            </div>
+            <figcaption>The threadless build runs from a local file in a compatible browser.</figcaption>
+          </figure>
+        </article>
+
+        <article class="project-row project-row-detail" id="edge-remover">
+          <div class="project-number">
+            <span aria-hidden="true">05</span>
+            <p>2021–22</p>
+          </div>
+          <div class="project-main">
+            <h2>Microsoft Edge Remover</h2>
+            <p class="project-lede">A Windows systems utility I started at age 11 in middle school.</p>
+            <p>I wrote Windows batch scripts to remove Chromium-based Microsoft Edge and the older Edge UWP package. The scripts used PowerShell and the Windows Registry, offered an optional system restore point, and later gained a graphical interface.</p>
+            <div class="tags" aria-label="Technologies">
+              <span>Windows batch</span><span>PowerShell</span><span>Windows Registry</span>
+            </div>
+            <a class="project-link" href="https://github.com/windowsrefundday/edge-remover-test">Archived source on GitHub</a>
+          </div>
+          <figure class="project-figure">
+            <img src="assets/edge-remover.png" alt="Microsoft Edge Remover graphical interface with browser removal and restore point options" loading="lazy">
+            <figcaption>Screenshot of the later graphical version from the project README.</figcaption>
+          </figure>
         </article>
       </section>
     </main>

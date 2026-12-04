@@ -41,13 +41,14 @@
       <aside class="index-rail">
         <h1>Resume</h1>
         <ol class="toc">
-          <li>Index</li>
-          <li>Education</li>
-          <li>Experience</li>
-          <li>Awards</li>
-          <li>Certifications</li>
-          <li>Activities</li>
-          <li>Skills</li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
         </ol>
         <a class="small-download" href="assets/joel-resume.pdf" target="_blank" rel="noreferrer">Download resume ↗</a>
       </aside>
@@ -55,51 +56,84 @@
       <section class="resume-index">
         <div class="section-heading">
           <div>
-            <h2>Resume Index</h2>
-            <p>A structured summary of education, experience, achievements, and skills.</p>
+            <h2>Joel Manuel</h2>
+            <p>Raleigh, NC · <a href="mailto:joeljmanuel@gmail.com">Email</a> · <a href="https://github.com/windowsrefundday">GitHub</a> · <a href="https://www.linkedin.com/in/joel-manuel-372265268">LinkedIn</a></p>
           </div>
           <a class="action-button" href="assets/joel-resume.pdf" target="_blank" rel="noreferrer">
             <span class="icon document"></span>Full PDF<span class="arrow">↗</span>
           </a>
         </div>
 
-        <article class="resume-row">
-          <span class="row-number">01</span>
+        <article class="resume-row" id="education">
+          <span class="row-number" aria-hidden="true">01</span>
           <div><h3>Education</h3><p>Enloe High School</p></div>
-          <div><p>Aug 2024 - Jun 2028</p><p>Sophomore student focused on technology, entrepreneurship, and problem solving.</p></div>
+          <div><p>Class of 2028</p><p>Coursework and activities in technology, entrepreneurship, and software development.</p></div>
         </article>
-        <article class="resume-row">
-          <span class="row-number">02</span>
-          <div><h3>Experience</h3><p>Master Chang Martial Arts</p></div>
-          <div><p>Jun 2024 - Present</p><p>Lead and mentor younger students, assist instructors, and coordinate class operations.</p></div>
-        </article>
-        <article class="resume-row">
-          <span class="row-number">03</span>
-          <div><h3>Awards</h3><p>FBLA / DECA</p></div>
-          <div>
-            <ul>
-              <li>FBLA National Champion, Computer Problem Solving</li>
-              <li>1st Place, Exploring Technology - FBLA NC</li>
-              <li>4th Place, Data Science & AI - FBLA NC</li>
-              <li>American Marketing Association Award - DECA Food Marketing Series</li>
-            </ul>
+        <article class="resume-row" id="experience">
+          <span class="row-number" aria-hidden="true">02</span>
+          <div><h3>Experience</h3></div>
+          <div class="resume-entries">
+            <div>
+              <h4>Master Chang Martial Arts <span>Jun 2024–present</span></h4>
+              <p>Teach younger students, lead parts of classes, and adapt instruction for beginners. Assist instructors with class operations.</p>
+            </div>
+            <div>
+              <h4>Nonprofit website support</h4>
+              <p>Helped build and maintain a nonprofit website with Next.js and TypeScript.</p>
+            </div>
           </div>
         </article>
-        <article class="resume-row">
-          <span class="row-number">04</span>
+        <article class="resume-row" id="leadership">
+          <span class="row-number" aria-hidden="true">03</span>
+          <div><h3>Leadership</h3></div>
+          <div class="resume-entries">
+            <div>
+              <h4>Founder &amp; President, AI and Technology Innovation Club <span>Aug 2026–present</span></h4>
+              <p>Prepared recruiting materials for Enloe’s Flight School and designed a hands-on workshop and project lab format for students building websites, apps, and automations.</p>
+            </div>
+          </div>
+        </article>
+        <article class="resume-row" id="awards">
+          <span class="row-number" aria-hidden="true">04</span>
+          <div><h3>Awards</h3><p>FBLA / DECA</p></div>
+          <ul>
+            <li>2nd place nationally, Computer Problem Solving (FBLA, 2025)</li>
+            <li>4th place, Data Science &amp; AI (NC FBLA, 2026)</li>
+            <li>4th place, Cybersecurity (NC FBLA)</li>
+            <li>1st place, Exploring Technology, Middle Level (NC FBLA)</li>
+            <li>American Marketing Association Award, Food Marketing Series (DECA)</li>
+          </ul>
+        </article>
+        <article class="resume-row" id="certifications">
+          <span class="row-number" aria-hidden="true">05</span>
           <div><h3>Certifications</h3><p>Python Institute</p></div>
-          <div><p>May 2025</p><p>PCEP - Certified Entry-Level Python Programmer.</p></div>
+          <div><p>PCEP, Certified Entry-Level Python Programmer</p><p>May 2, 2025</p></div>
         </article>
-        <article class="resume-row">
-          <span class="row-number">05</span>
-          <div><h3>Activities</h3><p>TSA, FBLA, DECA</p></div>
-          <div><p>Current competitor in Drone/UAV and Audio Podcasting events; active in technology and business competitions.</p></div>
+        <article class="resume-row" id="activities">
+          <span class="row-number" aria-hidden="true">06</span>
+          <div><h3>Activities</h3></div>
+          <ul>
+            <li>TSA Audio Podcasting team: 1st place at districts and top 10 at states</li>
+            <li>TSA Drone/UAV: competed on a five-person team</li>
+            <li>American Computer Science League: Intermediate competitor</li>
+          </ul>
         </article>
-        <article class="resume-row">
-          <span class="row-number">06</span>
+        <article class="resume-row" id="projects">
+          <span class="row-number" aria-hidden="true">07</span>
+          <div><h3>Projects</h3></div>
+          <ul class="resume-projects">
+            <li><a href="projects.html#matterhub">MatterHub</a> — Raspberry Pi and Home Assistant smart-home kiosk.</li>
+            <li><a href="projects.html#networkly">Networkly / Zupreo</a> — AI-assisted discovery for student opportunities.</li>
+            <li><a href="projects.html#opencat">OpenCat</a> — Native macOS keyboard navigation in Swift and AppKit.</li>
+            <li><a href="projects.html#horizon">Horizon in one HTML file</a> — Rust/WebAssembly and WebGPU packaging pipeline with offline saves.</li>
+            <li><a href="projects.html#edge-remover">Microsoft Edge Remover</a> — Windows batch utility started at age 11 (2021–22).</li>
+          </ul>
+        </article>
+        <article class="resume-row" id="skills">
+          <span class="row-number" aria-hidden="true">08</span>
           <div><h3>Skills</h3><p>Technical systems</p></div>
           <div class="skill-grid">
-            <span>Python</span><span>API Integration</span><span>Web-Based Systems</span><span>Smart Home Systems</span>
+            <span>Python</span><span>Swift</span><span>Rust / WebAssembly tooling</span><span>Windows batch</span><span>API Integration</span><span>Web-Based Systems</span><span>Smart Home Systems</span>
             <span>Raspberry Pi</span><span>Home Assistant</span><span>Google Cloud</span><span>Databases</span>
             <span>AI Concepts</span><span>Machine Learning Concepts</span><span>OpenCV</span><span>Leadership</span>
           </div>
