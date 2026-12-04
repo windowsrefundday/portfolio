@@ -64,6 +64,7 @@ export function layout(page, description, body, script = "") {
   </footer>
   ${isAbout ? '<script type="module" src="src/hero-nav.mjs"></script>' : ""}
   ${script ? `<script type="module" src="${script}"></script>` : ""}
+  <script data-goatcounter="https://joelmanuel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 `;

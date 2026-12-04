@@ -13,6 +13,11 @@
     "title": "Experience",
     "entries": [
       {
+        "title": "IT Intern, Durham VA IT",
+        "date": "Summer 2026",
+        "detail": "Helped process computers for the IT team. Built a tool that turns a service-tag scan into a verified warranty lookup and a printed label, cutting the average from about 53 to 15 seconds per computer in a small on-site test."
+      },
+      {
         "title": "Master Chang Martial Arts",
         "date": "Jun 2024–present",
         "detail": "Teach younger students, lead parts of classes, and adapt instruction for beginners. Assist instructors with class operations."
@@ -70,14 +75,19 @@
     "title": "Projects",
     "linkedList": [
       {
+        "label": "Warranty Label Printer",
+        "href": "projects.html#warranty-label-printer",
+        "detail": "Scan-to-label warranty tool built for Durham VA IT."
+      },
+      {
         "label": "MatterHub",
         "href": "projects.html#matterhub",
         "detail": "Raspberry Pi and Home Assistant smart-home kiosk."
       },
       {
-        "label": "Networkly / Zupreo",
+        "label": "Networkly",
         "href": "projects.html#networkly",
-        "detail": "AI-assisted discovery for student opportunities."
+        "detail": "Early AI-agent-native opportunity finder for students. A startup attempt that didn’t take off."
       },
       {
         "label": "OpenCat",

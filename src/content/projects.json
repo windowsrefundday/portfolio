@@ -1,5 +1,56 @@
 [
   {
+    "id": "warranty-label-printer",
+    "title": "Warranty Label Printer",
+    "date": "Summer 2026",
+    "summary": "From service-tag scan to printed warranty label in about 15 seconds.",
+    "details": [
+      "While interning with Durham VA IT, I kept repeating the same warranty lookup and handwritten label for every computer. I built a tool that checks the manufacturer’s site and prints the label from one scan, cutting the average time from 53 to 15 seconds in a small on-site test."
+    ],
+    "points": [
+      {
+        "label": "One scan to a printed label",
+        "detail": "A barcode scan or typed serial number looks up warranty information on the official HP or Lenovo site and prints a 3 × 1 inch label on a TSC MB341 thermal printer. If the warranty can’t be verified, it doesn’t print a warranty label."
+      },
+      {
+        "label": "Printer setup and calibration",
+        "detail": "Tools to print an alignment test, recalibrate the label-gap sensor, and save settings such as darkness, speed, and offset."
+      },
+      {
+        "label": "Modular design",
+        "detail": "Vendor lookup, label formatting, and printer communication are separate. The command line and web dashboard share one core, and a virtual output mode lets you check a label without the printer."
+      },
+      {
+        "label": "My role",
+        "detail": "I spotted the bottleneck while doing the job, decided what to automate, used AI to generate the code, and tested and tuned the workflow on real computers and the physical printer."
+      },
+      {
+        "label": "Result",
+        "detail": "52.6 seconds by hand and 14.9 seconds automated per computer, about 72% less time for the warranty-labeling step. The automated average comes from two runs totaling 10 computers. This was a small timing test, not a department-wide study. The Durham IT team started using the tool."
+      }
+    ],
+    "technologies": [
+      "Python",
+      "Playwright",
+      "thermal printing",
+      "Windows and macOS"
+    ],
+    "links": [
+      {
+        "label": "Public GitHub repo",
+        "href": "https://github.com/windowsrefundday/warranty-label-printer"
+      },
+      {
+        "label": "Side-by-side demo in the README",
+        "href": "https://github.com/windowsrefundday/warranty-label-printer#readme"
+      },
+      {
+        "label": "Cover image",
+        "href": "https://raw.githubusercontent.com/windowsrefundday/warranty-label-printer/main/docs/demo/warranty-label-demo.jpg"
+      }
+    ]
+  },
+  {
     "id": "matterhub",
     "title": "MatterHub",
     "date": "Jul 2025 - Present",
@@ -38,22 +89,26 @@
   },
   {
     "id": "networkly",
-    "title": "Networkly / Zupreo",
+    "title": "Networkly",
     "date": "Aug 2025 - Feb 2026",
-    "summary": "One product family with two branded versions: Networkly for the opportunities layer, Zupreo for the landing experience.",
+    "summary": "An early AI-agent-native opportunity finder for students. A startup attempt that didn’t take off.",
     "details": [],
     "points": [
       {
-        "label": "Zupreo landing",
-        "detail": "Find internships, research, and competitions matched to you."
+        "label": "Opportunity finder",
+        "detail": "Matches students with internships, research, and competitions."
       },
       {
-        "label": "Networkly opportunities",
+        "label": "AI agents",
         "detail": "AI-powered networking, opportunity discovery, and career guidance."
       },
       {
         "label": "Cloud experience",
         "detail": "Worked with Google Cloud services and database-related development."
+      },
+      {
+        "label": "Outcome",
+        "detail": "It never found traction as a business."
       }
     ],
     "technologies": [
@@ -66,10 +121,6 @@
       {
         "label": "Networkly",
         "href": "https://mendele.vercel.app/opportunities"
-      },
-      {
-        "label": "Zupreo",
-        "href": "https://zupreo.vercel.app/landing.html"
       }
     ]
   },
@@ -100,10 +151,10 @@
     "id": "horizon",
     "title": "Horizon in one HTML file",
     "date": "Nov 2026",
-    "summary": "A build pipeline that bundles the Horizon web port into one file.",
+    "summary": "Packaged the Rust-based Horizon Minecraft client, run in the browser with WebAssembly and WebGPU, into a single self-contained HTML file.",
     "details": [
-      "I built the packaging and rebuild scripts around upstream Horizon and horizon-web. The standard build uses Rust compiled to WebAssembly, WebGPU rendering, and Web Workers.",
-      "I also built a threadless offline variant using JavaScript Promise Integration (JSPI). In a Nov. 30 test, it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB."
+      "Horizon is an upstream Rust rewrite of the latest Minecraft Java client, and horizon-web is a fork that compiles it to WebAssembly with WebGPU rendering and Web Workers. I wrote the packaging and rebuild scripts that bundle the build and its resources into one HTML file of about 94 MiB, and update it with a single command. It does not include any game data, so you build it from your own copy of Minecraft.",
+      "I also built a threadless offline variant that needs no special server headers, using JavaScript Promise Integration (JSPI). It opens with a double-click. In a Nov. 30 test it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB."
     ],
     "points": [],
     "technologies": [
