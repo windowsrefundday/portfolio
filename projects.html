@@ -30,6 +30,7 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">From service-tag scan to printed warranty label in about 15 seconds.</p>
+
           <p>My assignment at Durham VA IT was imaging computers. While doing that, I kept repeating the same warranty lookup and handwritten label for every machine, so I went beyond the assignment and built a tool that checks the manufacturer’s site and prints the label from one scan, cutting the average time from 53 to 15 seconds in a small on-site test.</p>
           <ul><li><strong>One scan to a printed label.</strong> A barcode scan or typed serial number looks up warranty information on the official HP or Lenovo site and prints a 3 × 1 inch label on a TSC MB341 thermal printer. If the warranty can’t be verified, it doesn’t print a warranty label.</li><li><strong>Printer setup and calibration.</strong> Tools to print an alignment test, recalibrate the label-gap sensor, and save settings such as darkness, speed, and offset.</li><li><strong>Modular design.</strong> Vendor lookup, label formatting, and printer communication are separate. The command line and web dashboard share one core, and a virtual output mode lets you check a label without the printer.</li><li><strong>My role.</strong> I spotted the bottleneck while doing the job, decided what to automate, used AI to generate the code, and tested and tuned the workflow on real computers and the physical printer.</li><li><strong>Result.</strong> 52.6 seconds by hand and 14.9 seconds automated per computer, about 72% less time for the warranty-labeling step. The automated average comes from two runs totaling 10 computers. This was a small timing test, not a department-wide study. The Durham IT team started using the tool.</li></ul>
         </div>
@@ -45,6 +46,7 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC.</p>
+          <figure class="project-video"><video controls playsinline preload="metadata" poster="assets/matterhub-demo.jpg" src="assets/matterhub-demo.mp4" aria-label="The MatterHub kiosk controlling rooms and devices from its touchscreen."></video><figcaption>The MatterHub kiosk controlling rooms and devices from its touchscreen.</figcaption></figure>
 
           <ul><li><strong>Local-first architecture.</strong> Core smart-home interactions stay close to the home network.</li><li><strong>Home Assistant APIs.</strong> Device discovery, states, services, and automations through one surface.</li><li><strong>Web OS UI.</strong> Operating-system-style interface for real-time smart-home control.</li><li><strong>AI assistant.</strong> Exploring voice interaction and agent-based automation.</li></ul>
         </div>
@@ -61,6 +63,7 @@
         <div class="detail-copy">
           <p class="project-summary">An early AI-agent-native opportunity finder for students. A startup attempt that didn’t take off.</p>
 
+
           <ul><li><strong>Opportunity finder.</strong> Matches students with internships, research, and competitions.</li><li><strong>AI agents.</strong> AI-powered networking, opportunity discovery, and career guidance.</li><li><strong>Cloud experience.</strong> Worked with Google Cloud services and database-related development.</li><li><strong>Outcome.</strong> It never found traction as a business.</li></ul>
         </div>
         <div class="project-resources">
@@ -75,6 +78,7 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">Navigate macOS apps with the keyboard.</p>
+
           <p>OpenCat reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.</p><p>OpenCat is still in user testing.</p>
 
         </div>
@@ -90,6 +94,7 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">Packaged the Rust-based Horizon Minecraft client, run in the browser with WebAssembly and WebGPU, into a single self-contained HTML file.</p>
+
           <p>Horizon is an upstream Rust rewrite of the latest Minecraft Java client, and horizon-web is a fork that compiles it to WebAssembly with WebGPU rendering and Web Workers. I wrote the packaging and rebuild scripts that bundle the build and its resources into one HTML file of about 94 MiB, and update it with a single command. It does not include any game data, so you build it from your own copy of Minecraft.</p><p>I also built a threadless offline variant that needs no special server headers, using JavaScript Promise Integration (JSPI). It opens with a double-click. In a Nov. 30 test it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB.</p>
 
         </div>
@@ -105,6 +110,7 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">A Windows systems utility I started at age 11 in middle school.</p>
+
           <p>I wrote Windows batch scripts to remove Chromium-based Microsoft Edge and the older Edge UWP package. The scripts used PowerShell and the Windows Registry, offered an optional system restore point, and later gained a graphical interface.</p>
 
         </div>

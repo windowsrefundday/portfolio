@@ -11,6 +11,7 @@ export function projectPage(projects) {
         </div>
         <div class="detail-copy">
           <p class="project-summary">${html(project.summary)}</p>
+          ${project.video ? `<figure class="project-video"><video controls playsinline preload="metadata" poster="${html(project.video.poster)}" src="${html(project.video.src)}" aria-label="${html(project.video.caption)}"></video><figcaption>${html(project.video.caption)}</figcaption></figure>` : ""}
           ${project.details.map((detail) => `<p>${html(detail)}</p>`).join("")}
           ${project.points.length ? list(project.points, ({ label, detail }) => `<strong>${html(label)}.</strong> ${html(detail)}`) : ""}
         </div>

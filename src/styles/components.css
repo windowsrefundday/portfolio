@@ -123,6 +123,8 @@
 .detail-copy { max-width: 67ch; min-width: 0; }
 .detail-copy > * + * { margin-top: .75rem; }
 .project-summary { font-size: clamp(1.16rem, 1rem + .5vw, 1.45rem); font-weight: 700; line-height: 1.35; }
+.project-video video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--rule); background: #000; }
+.project-video figcaption { color: var(--secondary); font-size: .9rem; margin-top: .4rem; }
 .technology { color: var(--secondary); font-size: .96rem; }
 .technology strong { display: block; color: var(--text); margin-bottom: .25rem; }
 .link-list, .skill-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .45rem 1.05rem; }

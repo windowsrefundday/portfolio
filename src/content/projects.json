@@ -55,6 +55,11 @@
     "title": "MatterHub",
     "date": "Jul 2025 - Present",
     "summary": "AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC.",
+    "video": {
+      "src": "assets/matterhub-demo.mp4",
+      "poster": "assets/matterhub-demo.jpg",
+      "caption": "The MatterHub kiosk controlling rooms and devices from its touchscreen."
+    },
     "details": [],
     "points": [
       {
