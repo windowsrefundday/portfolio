@@ -10,6 +10,7 @@
   <link rel="preload" href="assets/fonts/google-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="src/styles/base.css">
   <link rel="stylesheet" href="src/styles/components.css">
+  <link rel="stylesheet" href="src/styles/hero.css">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -20,10 +21,13 @@
     </div>
   </header>
   <main id="content" class="container main-content">
-    <section class="intro">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-backdrop">
+        <img src="assets/portraits/joel-fbla.webp" width="291" height="218" alt="Joel Manuel holding his FBLA trophy" fetchpriority="high">
+      </div>
       <div class="intro-name">
         <p class="meta">Enloe High School, Class of 2028</p>
-        <h1>Joel Manuel</h1>
+        <h1 id="intro-title">Joel Manuel</h1>
       </div>
       <div class="intro-copy">
         <p class="intro-focus">AI, software systems, and smart home technology.</p>

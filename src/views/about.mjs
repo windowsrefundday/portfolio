@@ -9,10 +9,13 @@ function projectTitle(project) {
 
 export function about(projects) {
   return `
-    <section class="intro">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-backdrop">
+        <img src="assets/portraits/joel-fbla.webp" width="291" height="218" alt="Joel Manuel holding his FBLA trophy" fetchpriority="high">
+      </div>
       <div class="intro-name">
         <p class="meta">${site.education}</p>
-        <h1>${site.name}</h1>
+        <h1 id="intro-title">${site.name}</h1>
       </div>
       <div class="intro-copy">
         <p class="intro-focus">${site.focus}</p>

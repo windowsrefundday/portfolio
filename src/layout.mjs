@@ -40,7 +40,7 @@ export function layout(page, description, body, script = "") {
   <title>${escapeHtml(page.title)} | ${site.name}</title>
   <link rel="preload" href="assets/fonts/google-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="src/styles/base.css">
-  <link rel="stylesheet" href="src/styles/components.css">
+  <link rel="stylesheet" href="src/styles/components.css">${page.id === "about" ? '\n  <link rel="stylesheet" href="src/styles/hero.css">' : ""}
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>

@@ -17,28 +17,14 @@
 .site-header nav [aria-current="page"] { font-weight: 700; }
 .footer-inner { font-size: .95rem; padding-block: 1.55rem; }
 
-.intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
-  align-items: center;
-  gap: 2.25rem var(--column-gap);
-  min-height: clamp(19rem, 43svh, 33rem);
-}
-.intro h1, .page-heading h1 {
+.page-heading h1 {
   font-weight: 700;
   letter-spacing: -.052em;
   line-height: .94;
 }
-.intro h1 {
-  font-size: clamp(3.4rem, 9.25vw, 12rem);
-  margin-top: .6rem;
-}
-.intro-copy { max-width: 34rem; }
-.intro-focus { font-size: clamp(1.5rem, 1rem + 1.25vw, 2.35rem); line-height: 1.14; letter-spacing: -.038em; }
-.intro .measure, .page-heading p { margin-top: 1rem; color: var(--secondary); }
 .page-heading { max-width: 75ch; }
 .page-heading h1 { font-size: clamp(3.6rem, 8vw, 9rem); }
-.page-heading p { font-size: clamp(1.12rem, 1rem + .5vw, 1.55rem); }
+.page-heading p { margin-top: 1rem; color: var(--secondary); font-size: clamp(1.12rem, 1rem + .5vw, 1.55rem); }
 
 .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
 .button {
@@ -152,9 +138,7 @@ textarea { resize: vertical; }
 }
 
 @media (max-width: 47rem) {
-  .intro, .highlights, .project-index-row, .detail-row, .contact-grid { grid-template-columns: minmax(0, 1fr); }
-  .intro { min-height: auto; align-items: start; gap: 1.35rem; }
-  .intro h1 { font-size: clamp(3.4rem, 11vw, 5.4rem); }
+  .highlights, .project-index-row, .detail-row, .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .highlights { gap: 1.25rem; }
   .highlights > div + div { border-top: 1px solid var(--rule); padding-top: 1.25rem; }
   .detail-row { padding-block: 1.7rem; }
