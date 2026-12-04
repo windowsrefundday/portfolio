@@ -1,0 +1,20 @@
+import { escapeHtml as html, jumpLinks, link, list, pageHeader } from "../layout.mjs";
+
+export function projectPage(projects) {
+  return `${pageHeader("Projects", "Software I’ve built, from smart home systems to native apps and browser tooling.")}
+    ${jumpLinks(projects, "Jump to project")}
+    <div class="detail-list">${projects.map((project) => `
+      <article class="detail-row" id="${project.id}">
+        <div>
+          <p class="meta">${html(project.date)}</p>
+          <div class="inline-title"><h2>${html(project.title)}</h2>${project.status ? `<span class="status">${html(project.status)}</span>` : ""}</div>
+        </div>
+        <div class="detail-copy">
+          <p class="project-summary">${html(project.summary)}</p>
+          ${project.details.map((detail) => `<p>${html(detail)}</p>`).join("")}
+          ${project.points.length ? list(project.points, ({ label, detail }) => `<strong>${html(label)}.</strong> ${html(detail)}`) : ""}
+          <p class="technology"><strong>Technology</strong> ${html(project.technologies.join(", "))}</p>
+          ${project.links.length ? list(project.links, ({ label, href }) => link(label, href), "link-list") : ""}
+        </div>
+      </article>`).join("")}</div>`;
+}

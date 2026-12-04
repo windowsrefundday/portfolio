@@ -1,0 +1,149 @@
+[
+  {
+    "id": "matterhub",
+    "title": "MatterHub",
+    "date": "Jul 2025 - Present",
+    "summary": "AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC.",
+    "details": [],
+    "points": [
+      {
+        "label": "Local-first architecture",
+        "detail": "Core smart-home interactions stay close to the home network."
+      },
+      {
+        "label": "Home Assistant APIs",
+        "detail": "Device discovery, states, services, and automations through one surface."
+      },
+      {
+        "label": "Web OS UI",
+        "detail": "Operating-system-style interface for real-time smart-home control."
+      },
+      {
+        "label": "AI assistant",
+        "detail": "Exploring voice interaction and agent-based automation."
+      }
+    ],
+    "technologies": [
+      "AI",
+      "IoT",
+      "Privacy",
+      "Local-first"
+    ],
+    "links": [
+      {
+        "label": "View system diagram",
+        "href": "assets/matterhub-diagram.png"
+      }
+    ]
+  },
+  {
+    "id": "networkly",
+    "title": "Networkly / Zupreo",
+    "date": "Aug 2025 - Feb 2026",
+    "summary": "One product family with two branded versions: Networkly for the opportunities layer, Zupreo for the landing experience.",
+    "details": [],
+    "points": [
+      {
+        "label": "Zupreo landing",
+        "detail": "Find internships, research, and competitions matched to you."
+      },
+      {
+        "label": "Networkly opportunities",
+        "detail": "AI-powered networking, opportunity discovery, and career guidance."
+      },
+      {
+        "label": "Cloud experience",
+        "detail": "Worked with Google Cloud services and database-related development."
+      }
+    ],
+    "technologies": [
+      "Full-stack",
+      "AI",
+      "Cloud",
+      "Product Development"
+    ],
+    "links": [
+      {
+        "label": "Networkly",
+        "href": "https://mendele.vercel.app/opportunities"
+      },
+      {
+        "label": "Zupreo",
+        "href": "https://zupreo.vercel.app/landing.html"
+      }
+    ]
+  },
+  {
+    "id": "opencat",
+    "title": "OpenCat",
+    "date": "2026",
+    "summary": "Navigate macOS apps with the keyboard.",
+    "details": [
+      "OpenCat reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.",
+      "OpenCat is still in user testing."
+    ],
+    "points": [],
+    "technologies": [
+      "Swift 6",
+      "AppKit",
+      "ApplicationServices"
+    ],
+    "links": [
+      {
+        "label": "Email me to apply for early access",
+        "href": "mailto:joeljmanuel@gmail.com?subject=OpenCat%20early%20access"
+      }
+    ],
+    "status": "Alpha"
+  },
+  {
+    "id": "horizon",
+    "title": "Horizon in one HTML file",
+    "date": "Nov 2026",
+    "summary": "A build pipeline that bundles the Horizon web port into one file.",
+    "details": [
+      "I built the packaging and rebuild scripts around upstream Horizon and horizon-web. The standard build uses Rust compiled to WebAssembly, WebGPU rendering, and Web Workers.",
+      "I also built a threadless offline variant using JavaScript Promise Integration (JSPI). In a Nov. 30 test, it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB."
+    ],
+    "points": [],
+    "technologies": [
+      "Rust",
+      "WebAssembly",
+      "WebGPU",
+      "Web Workers",
+      "JSPI",
+      "IndexedDB"
+    ],
+    "links": [
+      {
+        "label": "Source and build notes",
+        "href": "https://github.com/windowsrefundday/horizon-single-html"
+      }
+    ]
+  },
+  {
+    "id": "edge-remover",
+    "title": "Microsoft Edge Remover",
+    "date": "2021–22",
+    "summary": "A Windows systems utility I started at age 11 in middle school.",
+    "details": [
+      "I wrote Windows batch scripts to remove Chromium-based Microsoft Edge and the older Edge UWP package. The scripts used PowerShell and the Windows Registry, offered an optional system restore point, and later gained a graphical interface."
+    ],
+    "points": [],
+    "technologies": [
+      "Windows batch",
+      "PowerShell",
+      "Windows Registry"
+    ],
+    "links": [
+      {
+        "label": "Archived source on GitHub",
+        "href": "https://github.com/windowsrefundday/edge-remover-test"
+      },
+      {
+        "label": "View original screenshot",
+        "href": "assets/edge-remover.png"
+      }
+    ]
+  }
+]

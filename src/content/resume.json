@@ -1,0 +1,121 @@
+[
+  {
+    "id": "education",
+    "title": "Education",
+    "subtitle": "Enloe High School",
+    "paragraphs": [
+      "Class of 2028",
+      "Coursework and activities in technology, entrepreneurship, and software development."
+    ]
+  },
+  {
+    "id": "experience",
+    "title": "Experience",
+    "entries": [
+      {
+        "title": "Master Chang Martial Arts",
+        "date": "Jun 2024–present",
+        "detail": "Teach younger students, lead parts of classes, and adapt instruction for beginners. Assist instructors with class operations."
+      },
+      {
+        "title": "Nonprofit website support",
+        "date": null,
+        "detail": "Helped build and maintain a nonprofit website with Next.js and TypeScript."
+      }
+    ]
+  },
+  {
+    "id": "leadership",
+    "title": "Leadership",
+    "entries": [
+      {
+        "title": "Founder & President, AI and Technology Innovation Club",
+        "date": "Aug 2026–present",
+        "detail": "Prepared recruiting materials for Enloe’s Flight School and designed a hands-on workshop and project lab format for students building websites, apps, and automations."
+      }
+    ]
+  },
+  {
+    "id": "awards",
+    "title": "Awards",
+    "subtitle": "FBLA / DECA",
+    "list": [
+      "2nd place nationally, Computer Problem Solving (FBLA, 2025)",
+      "4th place, Data Science & AI (NC FBLA, 2026)",
+      "4th place, Cybersecurity (NC FBLA)",
+      "1st place, Exploring Technology, Middle Level (NC FBLA)",
+      "American Marketing Association Award, Food Marketing Series (DECA)"
+    ]
+  },
+  {
+    "id": "certifications",
+    "title": "Certifications",
+    "subtitle": "Python Institute",
+    "paragraphs": [
+      "PCEP, Certified Entry-Level Python Programmer",
+      "May 2, 2025"
+    ]
+  },
+  {
+    "id": "activities",
+    "title": "Activities",
+    "list": [
+      "TSA Audio Podcasting team: 1st place at districts and top 10 at states",
+      "TSA Drone/UAV: competed on a five-person team",
+      "American Computer Science League: Intermediate competitor"
+    ]
+  },
+  {
+    "id": "projects",
+    "title": "Projects",
+    "linkedList": [
+      {
+        "label": "MatterHub",
+        "href": "projects.html#matterhub",
+        "detail": "Raspberry Pi and Home Assistant smart-home kiosk."
+      },
+      {
+        "label": "Networkly / Zupreo",
+        "href": "projects.html#networkly",
+        "detail": "AI-assisted discovery for student opportunities."
+      },
+      {
+        "label": "OpenCat",
+        "href": "projects.html#opencat",
+        "detail": "Native macOS keyboard navigation in Swift and AppKit."
+      },
+      {
+        "label": "Horizon in one HTML file",
+        "href": "projects.html#horizon",
+        "detail": "Rust/WebAssembly and WebGPU packaging pipeline with offline saves."
+      },
+      {
+        "label": "Microsoft Edge Remover",
+        "href": "projects.html#edge-remover",
+        "detail": "Windows batch utility started at age 11 (2021–22)."
+      }
+    ]
+  },
+  {
+    "id": "skills",
+    "title": "Skills",
+    "subtitle": "Technical systems",
+    "skills": [
+      "Python",
+      "Swift",
+      "Rust / WebAssembly tooling",
+      "Windows batch",
+      "API Integration",
+      "Web-Based Systems",
+      "Smart Home Systems",
+      "Raspberry Pi",
+      "Home Assistant",
+      "Google Cloud",
+      "Databases",
+      "AI Concepts",
+      "Machine Learning Concepts",
+      "OpenCV",
+      "Leadership"
+    ]
+  }
+]
