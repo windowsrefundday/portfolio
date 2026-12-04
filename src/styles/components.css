@@ -192,3 +192,5 @@ textarea { resize: vertical; }
 @media (max-width: 23rem) {
   .header-inner { width: calc(100% - .75rem); }
 }
+
+.print-only { display: none; }

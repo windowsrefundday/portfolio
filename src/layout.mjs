@@ -60,6 +60,7 @@ export function layout(page, description, body, script = "") {
         ${link("Email", `mailto:${site.email}`)}
         ${link("GitHub", site.github)}
         ${link("LinkedIn", site.linkedin)}
+        ${link(site.website.label, site.website.href, "print-only")}
       </nav>
     </div>
   </footer>

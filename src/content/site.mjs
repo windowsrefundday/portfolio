@@ -8,6 +8,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/joel-manuel-372265268",
   github: "https://github.com/windowsrefundday",
   social: "https://x.com/WindowsRefundDay",
+  website: { label: "joelmanuel.me", href: "https://joelmanuel.me/" },
   resume: "assets/joel-resume.pdf",
 };
 
