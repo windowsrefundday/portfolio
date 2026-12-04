@@ -36,7 +36,7 @@
       {
         "title": "Founder & President, AI and Technology Innovation Club",
         "date": "Aug 2026–present",
-        "detail": "Prepared recruiting materials for Enloe’s Flight School and designed a hands-on workshop and project lab format for students building websites, apps, and automations."
+        "detail": "Prepared recruiting materials for Enloe’s Flight School and designed a hands-on workshop and project lab format for students building websites, apps, and automations. The club is now entering hackathons, competing actively, and training members to win them."
       }
     ]
   },
@@ -63,13 +63,15 @@
   {
     "id": "awards",
     "title": "Awards",
-    "subtitle": "FBLA / DECA",
+    "subtitle": "FBLA / DECA / TSA",
     "list": [
       "2nd place nationally, Computer Problem Solving (FBLA, 2025)",
       "4th place, Data Science & AI (NC FBLA, 2026)",
       "4th place, Cybersecurity (NC FBLA)",
       "1st place, Exploring Technology, Middle Level (NC FBLA)",
-      "American Marketing Association Award, Food Marketing Series (DECA)"
+      "American Marketing Association Award, Food Marketing Series (DECA)",
+      "TSA Audio Podcasting: 1st place at districts, top 10 at states",
+      "TSA Drone/UAV: competed on a five-person team"
     ]
   },
   {
@@ -85,8 +87,6 @@
     "id": "activities",
     "title": "Activities",
     "list": [
-      "TSA Audio Podcasting team: 1st place at districts and top 10 at states",
-      "TSA Drone/UAV: competed on a five-person team",
       "American Computer Science League: Intermediate competitor"
     ]
   },
@@ -139,6 +139,10 @@
       "Smart Home Systems",
       "IoT Devices",
       "Home Assistant",
+      "IT Management",
+      "Virtual Machines",
+      "Environment Management",
+      "System Imaging",
       "Google Cloud",
       "Databases",
       "Claude Code",
