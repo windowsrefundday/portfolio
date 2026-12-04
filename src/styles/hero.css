@@ -22,15 +22,11 @@
 }
 
 .intro-backdrop img {
-  position: absolute;
-  inset: 0 0 0 50%;
   display: block;
-  width: 50%;
+  width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 58% 45%;
-  filter: grayscale(1);
-  mask-image: linear-gradient(to right, transparent, #000 26% 77%, transparent);
+  object-position: 75% 48%;
 }
 
 .intro-backdrop::after {
@@ -38,7 +34,7 @@
   inset: 0;
   content: "";
   background:
-    linear-gradient(to right, rgb(8 8 8 / .28), transparent 62%),
+    linear-gradient(to right, rgb(8 8 8 / .58), rgb(8 8 8 / .18) 50%, transparent 67%),
     linear-gradient(to top, var(--background), rgb(8 8 8 / .78) 13%, transparent 42%);
 }
 
@@ -66,17 +62,7 @@
 .intro .measure { margin-top: .75rem; color: var(--secondary); }
 .intro + .home-section { margin-top: clamp(1.5rem, 3vw, 3.5rem); }
 
-@media (width > 47rem) {
-  .intro-backdrop::before {
-    position: absolute;
-    inset: 0;
-    content: "";
-    background: url("../../assets/portraits/fbla-balcony-extension.webp") center calc(48% - 14px) / cover no-repeat;
-    opacity: .66;
-  }
-}
-
-@media (max-width: 47rem) {
+@media (max-width: 57rem) {
   .intro {
     min-height: auto;
     gap: 1.1rem;
@@ -89,10 +75,7 @@
   }
 
   .intro-backdrop img {
-    inset: 0;
-    width: 100%;
-    object-position: center 42%;
-    mask-image: none;
+    object-position: 96% 45%;
   }
 
   .intro-backdrop::after {
@@ -103,4 +86,17 @@
   .intro-copy { width: 100%; }
 
   .intro h1 { font-size: clamp(3.35rem, 11vw, 6rem); }
+}
+
+@media (max-width: 30rem) {
+  .intro .actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+
+  .intro .button {
+    padding-inline: .5rem;
+    font-size: .94rem;
+    text-align: center;
+  }
 }
