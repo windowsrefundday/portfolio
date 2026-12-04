@@ -5,7 +5,7 @@
     "date": "Summer 2026",
     "summary": "From service-tag scan to printed warranty label in about 15 seconds.",
     "details": [
-      "While interning with Durham VA IT, I kept repeating the same warranty lookup and handwritten label for every computer. I built a tool that checks the manufacturer’s site and prints the label from one scan, cutting the average time from 53 to 15 seconds in a small on-site test."
+      "My assignment at Durham VA IT was imaging computers. While doing that, I kept repeating the same warranty lookup and handwritten label for every machine, so I went beyond the assignment and built a tool that checks the manufacturer’s site and prints the label from one scan, cutting the average time from 53 to 15 seconds in a small on-site test."
     ],
     "points": [
       {
