@@ -29,8 +29,10 @@ export function about(projects) {
       <h2 id="highlights-title">Highlights</h2>
       <div class="highlights">
         <div><p class="meta">Education</p><h3>Enloe High School</h3><p>Class of 2028.</p></div>
-        <div><p class="meta">Leadership</p><h3>Founder &amp; President, AITC</h3><p>Enloe’s AI and Technology Innovation Club helps students learn by building websites, apps, and automations.</p></div>
-        <div><p class="meta">Recognition</p><h3>2nd nationally, FBLA</h3><p>Computer Problem Solving, 2025.</p></div>
+        <div><p class="meta">Experience</p><h3>${link("IT Intern, Durham VA IT", "projects.html#warranty-label-printer")}</h3><p>Built a scan-to-label warranty tool that cut the average from about 53 to 15 seconds per computer in a small on-site test.</p></div>
+        <div><p class="meta">Leadership</p><h3>Founder &amp; President, AITC</h3><p>Enloe’s AI and Technology Innovation Club. Students build websites, apps, and automations, and the club is now entering hackathons and training members to win them.</p></div>
+        <div><p class="meta">Recognition</p><h3>2nd nationally, FBLA</h3><p>Computer Problem Solving, 2025. Also placed at NC FBLA, TSA, and DECA.</p></div>
+        <div><p class="meta">AI development</p><h3>Building with AI since 2023</h3><p>Daily work with Claude Code and Codex, plus ${link("pi-antigravity-auth", "https://github.com/windowsrefundday/pi-antigravity-auth")}, an extension for the Pi coding agent.</p></div>
         <div><p class="meta">Current build</p><h3>${link("MatterHub", "projects.html#matterhub")}</h3><p>AI smart home system and Raspberry Pi kiosk platform integrating Home Assistant APIs.</p></div>
       </div>
     </section>
