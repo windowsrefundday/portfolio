@@ -134,6 +134,11 @@
     "title": "OpenCat",
     "date": "2026",
     "summary": "Navigate macOS apps with the keyboard.",
+    "video": {
+      "src": "assets/opencat-demo.mp4",
+      "poster": "assets/opencat-demo.webp",
+      "caption": "OpenCat labeling the clickable controls in Safari with short keyboard hints."
+    },
     "details": [
       "OpenCat reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.",
       "OpenCat is still in user testing."
