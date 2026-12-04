@@ -2,7 +2,10 @@ import { site } from "../content/site.mjs";
 import { escapeHtml as html, jumpLinks, link, list, pageHeader } from "../layout.mjs";
 
 function resumeContent(section) {
-  if (section.linkedList) return list(section.linkedList, ({ label, href, detail }) => `${link(label, href)}. ${html(detail)}`);
+  if (section.linkedList) {
+    const intro = (section.paragraphs ?? []).map((line) => `<p>${html(line)}</p>`).join("");
+    return intro + list(section.linkedList, ({ label, href, detail }) => `${link(label, href)}. ${html(detail)}`);
+  }
   if (section.list) return list(section.list);
   if (section.skills) return list(section.skills, html, "skill-list");
   if (section.paragraphs) return section.paragraphs.map((line) => `<p>${html(line)}</p>`).join("");

@@ -41,6 +41,31 @@
     ]
   },
   {
+    "id": "ai-development",
+    "title": "AI Development",
+    "subtitle": "Building with AI since 2023",
+    "paragraphs": [
+      "I have been developing with AI since 2023, and I work daily with coding agents such as Claude Code and Codex. I build the tooling around them: extensions, plugins, and the harnesses that connect agents to real workflows."
+    ],
+    "linkedList": [
+      {
+        "label": "pi-antigravity-auth",
+        "href": "https://github.com/windowsrefundday/pi-antigravity-auth",
+        "detail": "Extension for the Pi coding agent that adds Google Antigravity OAuth models, Gemini CLI quota routing, and multi-account rotation. Public on GitHub."
+      },
+      {
+        "label": "agysw",
+        "href": "https://github.com/windowsrefundday/antigravity-account-switch-cli",
+        "detail": "Command-line account switcher for the Antigravity CLI that rotates to the next healthy Google account when one hits its quota. 8 GitHub stars."
+      },
+      {
+        "label": "Pi and Hermes plugins",
+        "href": "https://github.com/windowsrefundday",
+        "detail": "Plugins and extensions for the Pi and Hermes agent harnesses."
+      }
+    ]
+  },
+  {
     "id": "awards",
     "title": "Awards",
     "subtitle": "FBLA / DECA",
