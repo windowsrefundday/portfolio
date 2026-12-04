@@ -4,7 +4,7 @@ export function projectPage(projects) {
   return `${pageHeader("Projects", "Software I’ve built, from smart home systems to native apps and browser tooling.")}
     ${jumpLinks(projects, "Jump to project")}
     <div class="detail-list">${projects.map((project) => `
-      <article class="detail-row" id="${project.id}">
+      <article class="detail-row project-detail" id="${project.id}">
         <div>
           <p class="meta">${html(project.date)}</p>
           <div class="inline-title"><h2>${html(project.title)}</h2>${project.status ? `<span class="status">${html(project.status)}</span>` : ""}</div>
@@ -13,6 +13,8 @@ export function projectPage(projects) {
           <p class="project-summary">${html(project.summary)}</p>
           ${project.details.map((detail) => `<p>${html(detail)}</p>`).join("")}
           ${project.points.length ? list(project.points, ({ label, detail }) => `<strong>${html(label)}.</strong> ${html(detail)}`) : ""}
+        </div>
+        <div class="project-resources">
           <p class="technology"><strong>Technology</strong> ${html(project.technologies.join(", "))}</p>
           ${project.links.length ? list(project.links, ({ label, href }) => link(label, href), "link-list") : ""}
         </div>

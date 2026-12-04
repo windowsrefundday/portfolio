@@ -10,13 +10,17 @@ function projectTitle(project) {
 export function about(projects) {
   return `
     <section class="intro">
-      <p class="meta">${site.education}</p>
-      <h1>${site.name}</h1>
-      <p class="intro-focus">${site.focus}</p>
-      <p class="measure">I’m based in Raleigh, NC and open to software engineering internships and research opportunities.</p>
-      <div class="actions">
-        ${link("View projects", "projects.html", "button")}
-        ${link("Download résumé", site.resume, "button button-secondary")}
+      <div class="intro-name">
+        <p class="meta">${site.education}</p>
+        <h1>${site.name}</h1>
+      </div>
+      <div class="intro-copy">
+        <p class="intro-focus">${site.focus}</p>
+        <p class="measure">I’m based in Raleigh, NC and open to software engineering internships and research opportunities.</p>
+        <div class="actions">
+          ${link("View projects", "projects.html", "button")}
+          ${link("Download résumé", site.resume, "button button-secondary")}
+        </div>
       </div>
     </section>
     <section class="home-section" aria-labelledby="highlights-title">

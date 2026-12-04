@@ -1,12 +1,22 @@
+@font-face {
+  font-family: "Google Sans";
+  src: url("../../assets/fonts/google-sans-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
 :root {
-  color-scheme: light;
-  --background: #fff;
-  --text: #101010;
-  --secondary: #4c4c4c;
-  --rule: #d3d3d3;
-  --max-width: 68rem;
-  --side: clamp(1.25rem, 5vw, 3rem);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color-scheme: dark;
+  --background: #080808;
+  --text: #f5f5f5;
+  --secondary: #b8b8b8;
+  --rule: #363636;
+  --strong-rule: #777;
+  --control: #101010;
+  --side: clamp(1.25rem, 4.75vw, 7rem);
+  --column-gap: clamp(1.5rem, 4vw, 6rem);
+  font-family: "Google Sans", system-ui, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -18,35 +28,26 @@ body {
   flex-direction: column;
   background: var(--background);
   color: var(--text);
-  font-size: 1rem;
-  line-height: 1.6;
+  font-size: clamp(1.0625rem, .99rem + .15vw, 1.1875rem);
+  line-height: 1.58;
 }
 
 h1, h2, h3, p, ul, dl { margin: 0; }
-h1, h2, h3 { line-height: 1.13; text-wrap: balance; }
-h2 { font-size: clamp(1.55rem, 2.8vw, 2rem); letter-spacing: -.035em; }
-h3 { font-size: 1.125rem; letter-spacing: -.015em; }
+h1, h2, h3 { line-height: 1.08; }
+h2 { font-size: clamp(1.65rem, 1.2rem + 1.7vw, 2.65rem); letter-spacing: -.038em; }
+h3 { font-size: clamp(1.18rem, 1rem + .45vw, 1.45rem); letter-spacing: -.022em; }
 ul { padding-inline-start: 1.25em; }
-li + li { margin-top: .35rem; }
+li + li { margin-top: .45rem; }
 
-a {
-  color: inherit;
-  text-decoration-thickness: 1px;
-  text-underline-offset: .22em;
-}
-
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .23em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
 
 button, input, textarea { font: inherit; }
 button { cursor: pointer; }
 
-.container {
-  width: min(var(--max-width), calc(100% - 2 * var(--side)));
-  margin-inline: auto;
-}
-
-.main-content { flex: 1; padding-block: clamp(2.5rem, 7vw, 5.5rem); }
+.container { width: calc(100% - 2 * var(--side)); margin-inline: auto; }
+.main-content { flex: 1; padding-block: clamp(3rem, 7vw, 8rem); }
 .measure { max-width: 62ch; }
 
 .skip-link {
@@ -55,9 +56,8 @@ button { cursor: pointer; }
   top: .5rem;
   left: .5rem;
   padding: .6rem 1rem;
-  color: #fff;
-  background: #101010;
-  transform: translateY(-150%);
+  color: var(--background);
+  background: var(--text);
+  transform: translateY(-160%);
 }
-
 .skip-link:focus { transform: none; }

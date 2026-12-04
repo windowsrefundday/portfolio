@@ -35,8 +35,10 @@ export function layout(page, description, body, script = "") {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
   <meta name="description" content="${escapeHtml(description)}">
   <title>${escapeHtml(page.title)} | ${site.name}</title>
+  <link rel="preload" href="assets/fonts/google-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="src/styles/base.css">
   <link rel="stylesheet" href="src/styles/components.css">
 </head>

@@ -4,8 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
   <meta name="description" content="Selected engineering and software projects.">
   <title>Projects | Joel Manuel</title>
+  <link rel="preload" href="assets/fonts/google-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="src/styles/base.css">
   <link rel="stylesheet" href="src/styles/components.css">
 </head>
@@ -20,7 +22,7 @@
   <main id="content" class="container main-content"><header class="page-heading"><h1>Projects</h1><p>Software I’ve built, from smart home systems to native apps and browser tooling.</p></header>
     <nav class="jump-links" aria-label="Jump to project"><a href="#matterhub">MatterHub</a><a href="#networkly">Networkly / Zupreo</a><a href="#opencat">OpenCat</a><a href="#horizon">Horizon in one HTML file</a><a href="#edge-remover">Microsoft Edge Remover</a></nav>
     <div class="detail-list">
-      <article class="detail-row" id="matterhub">
+      <article class="detail-row project-detail" id="matterhub">
         <div>
           <p class="meta">Jul 2025 - Present</p>
           <div class="inline-title"><h2>MatterHub</h2></div>
@@ -29,11 +31,13 @@
           <p class="project-summary">AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC.</p>
 
           <ul><li><strong>Local-first architecture.</strong> Core smart-home interactions stay close to the home network.</li><li><strong>Home Assistant APIs.</strong> Device discovery, states, services, and automations through one surface.</li><li><strong>Web OS UI.</strong> Operating-system-style interface for real-time smart-home control.</li><li><strong>AI assistant.</strong> Exploring voice interaction and agent-based automation.</li></ul>
+        </div>
+        <div class="project-resources">
           <p class="technology"><strong>Technology</strong> AI, IoT, Privacy, Local-first</p>
           <ul class="link-list"><li><a href="assets/matterhub-diagram.png">View system diagram</a></li></ul>
         </div>
       </article>
-      <article class="detail-row" id="networkly">
+      <article class="detail-row project-detail" id="networkly">
         <div>
           <p class="meta">Aug 2025 - Feb 2026</p>
           <div class="inline-title"><h2>Networkly / Zupreo</h2></div>
@@ -42,11 +46,13 @@
           <p class="project-summary">One product family with two branded versions: Networkly for the opportunities layer, Zupreo for the landing experience.</p>
 
           <ul><li><strong>Zupreo landing.</strong> Find internships, research, and competitions matched to you.</li><li><strong>Networkly opportunities.</strong> AI-powered networking, opportunity discovery, and career guidance.</li><li><strong>Cloud experience.</strong> Worked with Google Cloud services and database-related development.</li></ul>
+        </div>
+        <div class="project-resources">
           <p class="technology"><strong>Technology</strong> Full-stack, AI, Cloud, Product Development</p>
           <ul class="link-list"><li><a href="https://mendele.vercel.app/opportunities">Networkly</a></li><li><a href="https://zupreo.vercel.app/landing.html">Zupreo</a></li></ul>
         </div>
       </article>
-      <article class="detail-row" id="opencat">
+      <article class="detail-row project-detail" id="opencat">
         <div>
           <p class="meta">2026</p>
           <div class="inline-title"><h2>OpenCat</h2><span class="status">Alpha</span></div>
@@ -55,11 +61,13 @@
           <p class="project-summary">Navigate macOS apps with the keyboard.</p>
           <p>OpenCat reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.</p><p>OpenCat is still in user testing.</p>
 
+        </div>
+        <div class="project-resources">
           <p class="technology"><strong>Technology</strong> Swift 6, AppKit, ApplicationServices</p>
           <ul class="link-list"><li><a href="mailto:joeljmanuel@gmail.com?subject=OpenCat%20early%20access">Email me to apply for early access</a></li></ul>
         </div>
       </article>
-      <article class="detail-row" id="horizon">
+      <article class="detail-row project-detail" id="horizon">
         <div>
           <p class="meta">Nov 2026</p>
           <div class="inline-title"><h2>Horizon in one HTML file</h2></div>
@@ -68,11 +76,13 @@
           <p class="project-summary">A build pipeline that bundles the Horizon web port into one file.</p>
           <p>I built the packaging and rebuild scripts around upstream Horizon and horizon-web. The standard build uses Rust compiled to WebAssembly, WebGPU rendering, and Web Workers.</p><p>I also built a threadless offline variant using JavaScript Promise Integration (JSPI). In a Nov. 30 test, it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB.</p>
 
+        </div>
+        <div class="project-resources">
           <p class="technology"><strong>Technology</strong> Rust, WebAssembly, WebGPU, Web Workers, JSPI, IndexedDB</p>
           <ul class="link-list"><li><a href="https://github.com/windowsrefundday/horizon-single-html">Source and build notes</a></li></ul>
         </div>
       </article>
-      <article class="detail-row" id="edge-remover">
+      <article class="detail-row project-detail" id="edge-remover">
         <div>
           <p class="meta">2021–22</p>
           <div class="inline-title"><h2>Microsoft Edge Remover</h2></div>
@@ -81,6 +91,8 @@
           <p class="project-summary">A Windows systems utility I started at age 11 in middle school.</p>
           <p>I wrote Windows batch scripts to remove Chromium-based Microsoft Edge and the older Edge UWP package. The scripts used PowerShell and the Windows Registry, offered an optional system restore point, and later gained a graphical interface.</p>
 
+        </div>
+        <div class="project-resources">
           <p class="technology"><strong>Technology</strong> Windows batch, PowerShell, Windows Registry</p>
           <ul class="link-list"><li><a href="https://github.com/windowsrefundday/edge-remover-test">Archived source on GitHub</a></li><li><a href="assets/edge-remover.png">View original screenshot</a></li></ul>
         </div>
