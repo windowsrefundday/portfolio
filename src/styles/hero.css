@@ -17,17 +17,20 @@
 .intro-backdrop {
   position: absolute;
   z-index: -1;
-  inset: 0 0 0 50%;
+  inset: 0;
   pointer-events: none;
 }
 
 .intro-backdrop img {
+  position: absolute;
+  inset: 0 0 0 50%;
   display: block;
-  width: 100%;
+  width: 50%;
   height: 100%;
   object-fit: cover;
   object-position: 58% 45%;
   filter: grayscale(1);
+  mask-image: linear-gradient(to right, transparent, #000 26% 77%, transparent);
 }
 
 .intro-backdrop::after {
@@ -35,9 +38,8 @@
   inset: 0;
   content: "";
   background:
-    radial-gradient(ellipse at 53% 43%, transparent 24%, rgb(8 8 8 / .3) 54%, var(--background) 97%),
-    linear-gradient(to right, var(--background), transparent 35%),
-    linear-gradient(to top, var(--background), rgb(8 8 8 / .75) 14%, transparent 47%);
+    linear-gradient(to right, rgb(8 8 8 / .28), transparent 62%),
+    linear-gradient(to top, var(--background), rgb(8 8 8 / .78) 13%, transparent 42%);
 }
 
 .intro-name,
@@ -64,6 +66,16 @@
 .intro .measure { margin-top: .75rem; color: var(--secondary); }
 .intro + .home-section { margin-top: clamp(1.5rem, 3vw, 3.5rem); }
 
+@media (width > 47rem) {
+  .intro-backdrop::before {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background: url("../../assets/portraits/fbla-balcony-extension.webp") center calc(48% - 14px) / cover no-repeat;
+    opacity: .66;
+  }
+}
+
 @media (max-width: 47rem) {
   .intro {
     min-height: auto;
@@ -76,7 +88,12 @@
     height: clamp(19rem, 83vw, 31rem);
   }
 
-  .intro-backdrop img { object-position: center 42%; }
+  .intro-backdrop img {
+    inset: 0;
+    width: 100%;
+    object-position: center 42%;
+    mask-image: none;
+  }
 
   .intro-backdrop::after {
     background: linear-gradient(to top, var(--background), rgb(8 8 8 / .82) 10%, rgb(8 8 8 / .18) 51%, transparent 70%);
