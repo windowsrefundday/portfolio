@@ -206,5 +206,23 @@
         "href": "assets/edge-remover.png"
       }
     ]
+  },
+  {
+    "id": "hackintosh",
+    "title": "Hackintosh",
+    "date": "2020",
+    "summary": "Ran macOS on non-Apple hardware, back when Hackintoshing was still young.",
+    "details": [
+      "I evaluated and configured the plists that macOS needs to boot on a PC, and worked out how to run it on an NVIDIA GPU. In 2020 I wrote documentation for that setup. It was an older macOS build, but it worked, and it gave me a solid conceptual understanding of how an operating system boots and finds its hardware.",
+      "It built on earlier tinkering: I booted my first virtual machine at age 7."
+    ],
+    "points": [],
+    "technologies": [
+      "macOS",
+      "plist configuration",
+      "NVIDIA GPU",
+      "Virtual machines"
+    ],
+    "links": []
   }
 ]
