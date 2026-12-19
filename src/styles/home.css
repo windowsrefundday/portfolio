@@ -1,0 +1,315 @@
+/* Align the archive with the foot of the current issue. */
+.ts-edition {
+  box-sizing: border-box;
+  display: grid;
+  isolation: isolate;
+  --space: clamp(min(1.25rem, 6vw), 3.8vw, 6rem);
+  min-block-size: min(96svh, 78vw);
+  padding: var(--space);
+  gap: clamp(.85rem, 1.65vw, 2rem);
+  align-items: center;
+  grid-template-columns: 2.5fr 4fr 3fr;
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas:
+    "title title title"
+    "context work other"
+    "menu work other";
+}
+.ts-edition > * {
+  margin: 0;
+  min-inline-size: 0;
+}
+:where(.ts-edition :is(img, video, svg, canvas)) {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+  object-fit: contain;
+}
+.ts-edition > .title {
+  grid-area: title;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  font-size: clamp(1.9rem, 9.3vw, 13rem);
+  font-weight: 635;
+  letter-spacing: -0.024em;
+  line-height: 0.99;
+}
+.ts-edition > .context {
+  grid-area: context;
+  font-size: clamp(1.125rem, 1.56vw, 2rem);
+  max-inline-size: 41ch;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.ts-edition > .menu {
+  grid-area: menu;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem 1.35rem;
+  font-size: clamp(1rem, .8rem + .36vw, 1.325rem);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  flex-direction: column;
+  align-items: start;
+  justify-self: start;
+  align-self: end;
+}
+.ts-edition > .work {
+  grid-area: work;
+  align-self: end;
+}
+.ts-edition > .other {
+  grid-area: other;
+  align-self: end;
+  display: flex;
+  align-items: end;
+  gap: 1vw;
+}
+.ts-edition > .other > * {
+  min-inline-size: 0;
+  flex: 1;
+}
+.ts-edition > .other > :first-child {
+  flex: 2.2;
+}
+.ts-edition > .other img {
+  inline-size: 100%;
+  block-size: auto;
+}
+.ts-edition > .work img {
+  inline-size: auto;
+  block-size: auto;
+  max-block-size: 57svh;
+  margin-inline: auto 0;
+}
+@media not all and (max-width: 760px) {
+  .ts-edition > :is(.menu,.context) { min-inline-size: auto; overflow-wrap: break-word; }
+}
+@media (max-width: 760px) {
+  .ts-edition {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas:
+      "title"
+      "context"
+      "menu"
+      "work"
+      "other";
+    min-block-size: auto;
+  }
+  .ts-edition > .title {
+    font-size: clamp(1.65rem, 12.7vw, 17rem);
+  }
+  .ts-edition > .context {
+    align-self: start;
+  }
+  .ts-edition > .menu {
+    flex-direction: row;
+    justify-self: stretch;
+    justify-content: space-between;
+  }
+  .ts-edition > .other {
+    gap: .8rem;
+  }
+  .ts-edition > .work img {
+    inline-size: auto;
+    block-size: auto;
+    max-block-size: 52svh;
+    margin-inline: 0 auto;
+  }
+}
+.ts-edition {
+  font-family: "Instrument Sans", system-ui, sans-serif;
+}
+.ts-edition > .title {
+  font-family: "Anybody", system-ui, sans-serif;
+  font-weight: 610;
+  letter-spacing: -0.005em;
+  line-height: 1.04;
+  font-stretch: 78%;
+  word-spacing: .025em;
+}
+.ts-edition > .menu {
+  font-weight: 470;
+  letter-spacing: normal;
+}
+.ts-edition > .menu > :is([rel~=home],[data-ts-home]) {
+  font-size: clamp(1.375rem, 1rem + 1vw, 2.5rem);
+  font-family: "Anybody", system-ui, sans-serif;
+  font-weight: 610;
+  letter-spacing: -0.005em;
+  line-height: 1.04;
+  font-stretch: 78%;
+  word-spacing: .025em;
+}
+.ts-edition :where(button, input, select, textarea) {
+  font: inherit;
+}
+.ts-edition [hidden]:not([hidden="until-found"]) {
+  display: none;
+}
+
+.ts-flow {
+  --side: clamp(1.25rem, 4vw, 6rem);
+  --gap: clamp(1rem, 1.8vw, 2.25rem);
+}
+.ts-flow > * {
+  box-sizing: border-box;
+  display: grid;
+  padding-inline: var(--side);
+  gap: var(--gap);
+  align-items: center;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  overflow-wrap: anywhere;
+}
+.ts-flow > * > * { min-inline-size: 0; margin: 0; }
+:where(.ts-flow :is(img, svg, video, canvas)) { display: block; max-inline-size: 100%; block-size: auto; object-fit: contain; }
+.ts-flow > * > :is(.context, .second) { max-inline-size: 45ch; line-height: 1.45; }
+.ts-flow > * > .heading {
+  font-size: clamp(1.5rem, 3.2vw, 4rem);
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.ts-flow > * > .heading { grid-area: heading; }
+.ts-flow > * > .context { grid-area: context; }
+.ts-flow > * > .second { grid-area: second; }
+.ts-flow > * > .work { grid-area: work; }
+.ts-flow > * > .other { grid-area: other; }
+.ts-flow > * > .records { grid-area: records; }
+.ts-flow > * > .action { grid-area: action; }
+.ts-flow > .piece-2 {
+  margin-block-start: clamp(3rem, 7vw, 8rem);
+  grid-template-areas: ". heading heading heading . ." ". work work work work work";
+}
+.ts-flow > .piece-3 {
+  margin-block-start: clamp(4rem, 11vw, 13rem);
+  grid-template-areas: ". heading heading heading heading heading" "context context context . . .";
+}
+.ts-flow > .piece-4 {
+  margin-block-start: clamp(2rem, 4vw, 5rem);
+  grid-template-areas: ". . work work work ." ". . context context context .";
+}
+.ts-flow > .piece-5 {
+  margin-block-start: clamp(3rem, 7vw, 8rem);
+  grid-template-areas: "work work work work . ." "work work work work other other" ". . context context other other";
+}
+.ts-flow > .piece-6 {
+  margin-block-start: clamp(3rem, 7vw, 8rem);
+  grid-template-areas: "records records records records records records" ". . work work work work";
+}
+.ts-flow > .piece-7 {
+  margin-block-start: clamp(2rem, 4vw, 5rem);
+  grid-template-areas: ". heading heading heading . ." "records records records records records records";
+  align-items: start;
+}
+.ts-flow > .piece-8 {
+  margin-block-start: clamp(4rem, 11vw, 13rem);
+  grid-template-areas: "heading heading heading heading heading ." ". . context context context ." ". . action action action .";
+}
+@media (max-width: 760px) {
+  .ts-flow > .piece-2 { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: ". heading heading heading" "work work work work"; }
+  .ts-flow > .piece-3 { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "heading heading heading heading" ". context context context"; }
+  .ts-flow > .piece-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "work work work ." "context context context ."; }
+  .ts-flow > .piece-5 { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "work work work ." "context context context ." ". . other other"; }
+  .ts-flow > .piece-6 { grid-template-columns: repeat(1, minmax(0, 1fr)); grid-template-areas: "records" "work"; }
+  .ts-flow > .piece-7 { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "heading heading heading ." "records records records records"; }
+  .ts-flow > .piece-8 { grid-template-columns: repeat(1, minmax(0, 1fr)); grid-template-areas: "heading" "context" "action"; }
+}
+
+/* Portfolio overrides */
+.home { overflow-x: clip; }
+.ts-edition {
+  background: #000;
+  color: var(--paper);
+  --accent-soft: #86c9a1;
+}
+.ts-edition a:hover { color: var(--accent-soft); }
+.ts-edition :focus-visible { outline-color: var(--paper); }
+.ts-edition > .menu > :is([rel~=home],[data-ts-home]) { display: none; }
+@media (width <= 760px) {
+  .ts-edition > .menu > :is([rel~=home],[data-ts-home]) { display: inline-flex; }
+}
+.ts-edition > .work .portrait {
+  inline-size: 100%;
+  max-block-size: 66svh;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 88% 50%;
+  margin-inline: 0;
+}
+.ts-edition > .other { flex-direction: column; align-items: stretch; gap: clamp(.85rem, 1.65vw, 2rem); }
+.ts-edition > .other a { display: block; text-decoration: none; }
+.ts-edition > .other a img { aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: .45rem; }
+.ts-edition > .other a span { display: block; font-size: .95rem; text-decoration: underline; text-underline-offset: .21em; text-decoration-thickness: 1px; }
+.ts-edition > .other a:hover span { text-decoration-thickness: 2px; }
+
+.ts-flow > * > .heading { font-family: "Anybody", system-ui, sans-serif; font-stretch: 78%; font-weight: 610; letter-spacing: -.005em; word-spacing: .025em; }
+.ts-flow > * > .context { font-size: clamp(1.0625rem, .95rem + .45vw, 1.4rem); }
+.ts-flow > * > .context strong { font-weight: 640; }
+.ts-flow video, .ts-flow img { background: var(--night); }
+.ts-flow > .piece-5 { grid-template-areas: "work work work work work ." ". . context context context ."; }
+.ts-flow > .piece-5 .work video { aspect-ratio: 16 / 9; object-fit: cover; }
+
+.result { display: flex; flex-wrap: wrap; align-items: end; gap: .5rem clamp(2rem, 6vw, 8rem); }
+.result p { display: grid; gap: .35rem; }
+.result .number {
+  font-family: "Anybody", system-ui, sans-serif;
+  font-stretch: 78%;
+  font-weight: 610;
+  font-size: clamp(4rem, 14vw, 13rem);
+  line-height: .9;
+  letter-spacing: -.01em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.result .number.now { color: var(--accent); }
+.result .unit { font-size: 1rem; color: var(--muted); }
+.note { max-inline-size: 60ch; margin-top: clamp(1rem, 2vw, 2rem); color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
+.range { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.range li { margin: 0; border-bottom: 1px solid var(--rule); }
+.range a {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 2fr) minmax(0, 6fr);
+  gap: .25rem var(--gap);
+  align-items: baseline;
+  padding-block: clamp(.9rem, 1.6vw, 1.5rem);
+  text-decoration: none;
+}
+.range-name { font-family: "Anybody", system-ui, sans-serif; font-stretch: 78%; font-weight: 610; font-size: clamp(1.5rem, 3.2vw, 3.25rem); line-height: 1.04; }
+.range-date { color: var(--muted); font-size: 1rem; }
+.range-summary { font-size: 1.0625rem; line-height: 1.4; max-inline-size: 50ch; }
+.range a:hover .range-name, .range a:focus-visible .range-name { color: var(--accent); }
+.range-title { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.piece-6 figure { display: grid; gap: .6rem; justify-items: start; }
+.piece-6 figcaption { font-size: .95rem; color: var(--muted); max-inline-size: 36ch; }
+.piece-6 figure img { inline-size: 100%; max-inline-size: 521px; border: 1px solid var(--rule); }
+
+.credits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 3.5rem) var(--gap); }
+.credit { border-top: 1px solid var(--ink); padding-top: .9rem; display: grid; gap: .5rem; align-content: start; }
+.credit p { color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
+.piece-8 .action { display: grid; gap: 1.2rem; justify-items: start; }
+.piece-8 .more { font-size: 1rem; }
+.piece-8 { padding-block-end: clamp(4rem, 10vw, 11rem); }
+
+@media (max-width: 760px) {
+  .ts-flow > * > .heading { font-size: clamp(1.2rem, 5.4vw, 1.9rem); }
+  .range a { grid-template-columns: minmax(0, 1fr); }
+  .credits { grid-template-columns: minmax(0, 1fr); }
+  .ts-flow > .piece-2 { grid-template-areas: "heading heading heading heading" "work work work work"; }
+  .ts-flow > .piece-3 { grid-template-areas: "heading heading heading heading" "context context context context"; }
+  .ts-flow > .piece-4, .ts-flow > .piece-5 { grid-template-areas: "work work work work" "context context context context"; }
+  .ts-edition > .work .portrait { aspect-ratio: 5 / 4; max-block-size: none; object-position: 86% 22%; }
+  .ts-edition > .other { flex-direction: row; }
+}
+
+/* MatterHub piece */
+.ts-flow video, .ts-flow img { background: none; }
+.ts-flow > .piece-5 { grid-template-areas: "work work work work work ." ". . context context context ."; align-items: start; }
+.ts-flow > .piece-5 .work video { background: var(--night); }
+@media (max-width: 760px) {
+  .ts-flow > .piece-5 { grid-template-areas: "work work work work" "context context context context"; }
+}

@@ -10,6 +10,7 @@
 @media print {
   :root { color-scheme: light; --background: #fff; --text: #111; --secondary: #555; --rule: #bbb; }
   html, body { background: #fff; color: #111; font-size: 10pt; line-height: 1.35; font-family: "Roboto", system-ui, sans-serif; }
+  h1, h2, h3 { font-family: inherit; font-stretch: normal; letter-spacing: normal; }
   .skip-link, .site-header, .page-heading, .jump-links, .resume-actions { display: none !important; }
   body { display: flex; flex-direction: column; }
   .site-footer { order: -1; display: block; margin: 0 0 6pt; padding: 0; border: 0; background: none; }
@@ -24,6 +25,11 @@
   .detail-row p, .detail-row li { font-size: 10pt; margin: 1pt 0; }
   .meta { color: #555; font-size: 9pt; margin: 0; }
   .detail-copy { max-width: none; }
+  .detail-copy, .detail-copy ul:not(.skill-list, .link-list) { display: block; gap: 0; }
+  .detail-copy p, .detail-copy li { line-height: inherit; overflow-wrap: normal; }
+  .resume-entry + .resume-entry { margin-top: 1.25rem; }
+  .footer-inner a, .link-list a { min-height: 0; display: inline; }
+  .skill-list li { font-size: inherit; }
   .print-only { display: inline; }
   a { color: #111; text-decoration: none; }
   ul { margin: 2pt 0 0 14pt; padding: 0; }

@@ -4,32 +4,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#efefed">
   <meta name="description" content="Selected engineering and software projects.">
   <title>Projects | Joel Manuel</title>
-  <link rel="preload" href="assets/fonts/google-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="src/styles/font.css">
   <link rel="stylesheet" href="src/styles/base.css">
+  <link rel="stylesheet" href="src/styles/menu.css">
   <link rel="stylesheet" href="src/styles/components.css">
+  <link rel="stylesheet" href="src/styles/architecture.css">
   <link rel="stylesheet" href="src/styles/print.css" media="print">
+  <script type="module" src="src/menu.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="site-name">Joel Manuel</a>
-      <nav aria-label="Primary navigation"><a href="index.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="resume.html">Résumé</a><a href="contact.html">Contact</a></nav>
+      <nav class="site-nav" data-ts-menu aria-label="Primary navigation"><a href="index.html" rel="home">Joel Manuel</a><a href="projects.html" aria-current="page">Projects</a><a href="resume.html">Résumé</a><a href="contact.html" data-ts-keep>Contact</a></nav>
     </div>
   </header>
   <main id="content" class="container main-content"><header class="page-heading"><h1>Projects</h1><p>Software I’ve built, from smart home systems to native apps and browser tooling.</p></header>
-    <nav class="jump-links" aria-label="Jump to project"><a href="#warranty-label-printer">Warranty Label Printer</a><a href="#matterhub">MatterHub</a><a href="#networkly">Networkly</a><a href="#opencat">OpenCat</a><a href="#horizon">Horizon in one HTML file</a><a href="#edge-remover">Microsoft Edge Remover</a><a href="#hackintosh">Hackintosh</a></nav>
+    <nav class="jump-links" aria-label="Jump to project"><a href="#warranty-label-printer">Peel</a><a href="#opencat">OpenCat</a><a href="#horizon">Horizon in one HTML file</a><a href="#networkly">Networkly</a><a href="#matterhub">MatterHub</a><a href="#edge-remover">Microsoft Edge Remover</a><a href="#hackintosh">Hackintosh</a></nav>
     <div class="detail-list">
       <article class="detail-row project-detail" id="warranty-label-printer">
         <div>
           <p class="meta">Summer 2026</p>
-          <div class="inline-title"><h2>Warranty Label Printer</h2></div>
+          <div class="inline-title"><h2>Peel</h2></div>
         </div>
         <div class="detail-copy">
           <p class="project-summary">From service-tag scan to printed warranty label in about 15 seconds.</p>
+          <figure class="project-video"><img src="assets/peel-label.jpg" alt="A sample Peel label: HP warranty active, serial number, model, and expiration date" width="1600" height="1040" loading="lazy"><figcaption>A sample label in Peel’s 3 × 1 inch warranty layout. The serial number, model and dates are made up.</figcaption></figure>
 
           <p>My assignment at Durham VA IT was imaging computers. While doing that, I kept repeating the same warranty lookup and handwritten label for every machine, so I went beyond the assignment and built a tool that checks the manufacturer’s site and prints the label from one scan, cutting the average time from 53 to 15 seconds in a small on-site test.</p>
           <ul><li><strong>One scan to a printed label.</strong> A barcode scan or typed serial number looks up warranty information on the official HP or Lenovo site and prints a 3 × 1 inch label on a TSC MB341 thermal printer. If the warranty can’t be verified, it doesn’t print a warranty label.</li><li><strong>Printer setup and calibration.</strong> Tools to print an alignment test, recalibrate the label-gap sensor, and save settings such as darkness, speed, and offset.</li><li><strong>Modular design.</strong> Vendor lookup, label formatting, and printer communication are separate. The command line and web dashboard share one core, and a virtual output mode lets you check a label without the printer.</li><li><strong>My role.</strong> I spotted the bottleneck while doing the job, decided what to automate, used AI to generate the code, and tested and tuned the workflow on real computers and the physical printer.</li><li><strong>Result.</strong> 52.6 seconds by hand and 14.9 seconds automated per computer, about 72% less time for the warranty-labeling step. The automated average comes from two runs totaling 10 computers. This was a small timing test, not a department-wide study. The Durham IT team started using the tool.</li></ul>
@@ -39,38 +42,6 @@
           <ul class="link-list"><li><a href="https://github.com/windowsrefundday/warranty-label-printer">Public GitHub repo</a></li><li><a href="https://github.com/windowsrefundday/warranty-label-printer#readme">Side-by-side demo in the README</a></li><li><a href="https://raw.githubusercontent.com/windowsrefundday/warranty-label-printer/main/docs/demo/warranty-label-demo.jpg">Cover image</a></li></ul>
         </div>
       </article>
-      <article class="detail-row project-detail" id="matterhub">
-        <div>
-          <p class="meta">Jul 2025 - Present</p>
-          <div class="inline-title"><h2>MatterHub</h2></div>
-        </div>
-        <div class="detail-copy">
-          <p class="project-summary">AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC.</p>
-          <figure class="project-video"><video controls playsinline preload="metadata" poster="assets/matterhub-demo.jpg" src="assets/matterhub-demo.mp4" aria-label="The MatterHub kiosk controlling rooms and devices from its touchscreen."></video><figcaption>The MatterHub kiosk controlling rooms and devices from its touchscreen.</figcaption></figure>
-
-          <ul><li><strong>Local-first architecture.</strong> Core smart-home interactions stay close to the home network.</li><li><strong>Home Assistant APIs.</strong> Device discovery, states, services, and automations through one surface.</li><li><strong>Web OS UI.</strong> Operating-system-style interface for real-time smart-home control.</li><li><strong>AI assistant.</strong> Exploring voice interaction and agent-based automation.</li></ul>
-        </div>
-        <div class="project-resources">
-          <p class="technology"><strong>Technology</strong> AI, IoT, Privacy, Local-first</p>
-          <ul class="link-list"><li><a href="assets/matterhub-diagram.png">View system diagram</a></li></ul>
-        </div>
-      </article>
-      <article class="detail-row project-detail" id="networkly">
-        <div>
-          <p class="meta">Aug 2025 - Feb 2026</p>
-          <div class="inline-title"><h2>Networkly</h2></div>
-        </div>
-        <div class="detail-copy">
-          <p class="project-summary">An early AI-agent-native opportunity finder for students. A startup attempt that didn’t take off.</p>
-
-
-          <ul><li><strong>Opportunity finder.</strong> Matches students with internships, research, and competitions.</li><li><strong>AI agents.</strong> AI-powered networking, opportunity discovery, and career guidance.</li><li><strong>Cloud experience.</strong> Worked with Google Cloud services and database-related development.</li><li><strong>Outcome.</strong> It never found traction as a business.</li></ul>
-        </div>
-        <div class="project-resources">
-          <p class="technology"><strong>Technology</strong> Full-stack, AI, Cloud, Product Development</p>
-          <ul class="link-list"><li><a href="https://mendele.vercel.app/opportunities">Networkly</a></li></ul>
-        </div>
-      </article>
       <article class="detail-row project-detail" id="opencat">
         <div>
           <p class="meta">2026</p>
@@ -78,7 +49,8 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">Navigate macOS apps with the keyboard.</p>
-          <figure class="project-video"><video controls playsinline preload="metadata" poster="assets/opencat-demo.webp" src="assets/opencat-demo.mp4" aria-label="OpenCat labeling the clickable controls in Safari with short keyboard hints."></video><figcaption>OpenCat labeling the clickable controls in Safari with short keyboard hints.</figcaption></figure>
+
+          <figure class="project-video"><video controls playsinline preload="metadata" poster="assets/opencat-hero.jpg" src="assets/opencat-demo.mp4" aria-label="OpenCat labeling the clickable controls in Safari with short keyboard hints."></video><figcaption>OpenCat labeling the clickable controls in Safari with short keyboard hints.</figcaption></figure>
           <p>OpenCat reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.</p><p>OpenCat is still in user testing.</p>
 
         </div>
@@ -94,14 +66,90 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">Packaged the Rust-based Horizon Minecraft client, run in the browser with WebAssembly and WebGPU, into a single self-contained HTML file.</p>
+          <figure class="project-video"><img src="assets/horizon-title.jpg" alt="The word Horizon in large white letters over a blurred, blocky landscape" width="1600" height="1040" loading="lazy"><figcaption>Horizon, Minecraft in one HTML file.</figcaption></figure>
 
-          <p>Horizon is an upstream Rust rewrite of the latest Minecraft Java client, and horizon-web is a fork that compiles it to WebAssembly with WebGPU rendering and Web Workers. I wrote the packaging and rebuild scripts that bundle the build and its resources into one HTML file of about 94 MiB, and update it with a single command. It does not include any game data, so you build it from your own copy of Minecraft.</p><p>I also built a threadless offline variant that needs no special server headers, using JavaScript Promise Integration (JSPI). It opens with a double-click. In a Nov. 30 test it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB.</p>
+          <p>Horizon is an upstream Rust rewrite of the latest Minecraft Java client, and horizon-web is a fork that compiles it to WebAssembly with WebGPU rendering and Web Workers. I wrote the packaging and rebuild scripts that bundle the build and its resources into one HTML file of about 94 MiB, and update it with a single command. It does not include any game data, so you build it from your own copy of Minecraft.</p><p>I also built a threadless offline variant that needs no special server headers, using JavaScript Promise Integration (JSPI). It opens with a double-click. In a Nov. 30 test it ran a single-player world from a local HTML file and restored that world after reopening through IndexedDB.</p><p>This was my first attempt at AI swarming to solve a problem. I tied together several different harnesses and orchestrated them through T3 Code to compile the build. Clean-room implementations and similar techniques for having AI write Rust were already a thing, but this was my first experience with swarming.</p>
 
         </div>
         <div class="project-resources">
-          <p class="technology"><strong>Technology</strong> Rust, WebAssembly, WebGPU, Web Workers, JSPI, IndexedDB</p>
+          <p class="technology"><strong>Technology</strong> Rust, WebAssembly, WebGPU, Web Workers, JSPI, IndexedDB, AI swarming, T3 Code</p>
           <ul class="link-list"><li><a href="https://github.com/windowsrefundday/horizon-single-html">Source and build notes</a></li></ul>
         </div>
+      </article>
+      <article class="detail-row project-detail" id="networkly">
+        <div>
+          <p class="meta">Aug 2025 - Feb 2026</p>
+          <div class="inline-title"><h2>Networkly</h2></div>
+        </div>
+        <div class="detail-copy">
+          <p class="project-summary">An early AI-agent-native opportunity finder for students. A startup attempt that didn’t take off.</p>
+
+
+
+          <ul><li><strong>Opportunity finder.</strong> Matches students with internships, research, and competitions.</li><li><strong>AI agents.</strong> AI-powered networking, opportunity discovery, and career guidance.</li><li><strong>Cloud experience.</strong> Worked with Google Cloud services and database-related development.</li><li><strong>Outcome.</strong> It never found traction as a business.</li></ul>
+        </div>
+        <div class="project-resources">
+          <p class="technology"><strong>Technology</strong> Full-stack, AI, Cloud, Product Development</p>
+          <ul class="link-list"><li><a href="https://mendele.vercel.app/opportunities">Networkly</a></li></ul>
+        </div>
+      </article>
+      <article class="detail-row project-detail" id="matterhub">
+        <div>
+          <p class="meta">Jul 2025 - Present</p>
+          <div class="inline-title"><h2>MatterHub</h2></div>
+        </div>
+        <div class="detail-copy">
+          <p class="project-summary">AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC, running a Linux-based operating system I built.</p>
+
+          <figure class="project-video"><video controls playsinline preload="metadata" poster="assets/matterhub-demo.jpg" src="assets/matterhub-demo.mp4" aria-label="The MatterHub kiosk controlling rooms and devices from its touchscreen."></video><figcaption>The MatterHub kiosk controlling rooms and devices from its touchscreen.</figcaption></figure>
+
+          <ul><li><strong>Custom operating system.</strong> I built an entire Linux-based operating system for the MatterHub kiosk.</li><li><strong>Local-first architecture.</strong> Core smart-home interactions stay close to the home network.</li><li><strong>Home Assistant APIs.</strong> Device discovery, states, services, and automations through one surface.</li><li><strong>Web OS UI.</strong> Operating-system-style interface for real-time smart-home control.</li><li><strong>Hey Matter, our in-house AI assistant.</strong> An experimental, proactive assistant, our own modern-day Siri. It runs on the kiosk’s internal computer, has memory, works for more than the home, and can interface with OpenClaw.</li></ul>
+        </div>
+        <div class="project-resources">
+          <p class="technology"><strong>Technology</strong> Linux, AI, IoT, Privacy, Local-first</p>
+
+        </div>
+        <div class="project-figure"><figure class="arch" aria-labelledby="matterhub-arch-caption">
+  <p class="arch-lede"><strong>Local-first.</strong> Core smart-home interactions stay close to the home network.</p>
+  <div class="arch-map">
+    <section class="arch-kiosk" aria-labelledby="arch-kiosk-name">
+      <div class="arch-head">
+        <p class="arch-name" id="arch-kiosk-name">Raspberry Pi kiosk</p>
+        <p class="arch-desc">The touchscreen computer. It runs a Linux-based operating system I built.</p>
+      </div>
+      <div class="arch-inside">
+        <div class="arch-node">
+          <p class="arch-name">Web OS UI</p>
+          <p class="arch-desc">Operating-system-style interface for real-time smart-home control.</p>
+          <p class="arch-conn">Talks to Home Assistant.</p>
+          <span class="arch-link arch-link--down"><span aria-hidden="true"><span></span><span></span></span></span>
+        </div>
+        <div class="arch-node arch-node--exp">
+          <p class="arch-name">Hey Matter</p>
+          <p class="arch-kind">In-house AI assistant</p>
+          <p class="arch-desc">Our own proactive assistant, a modern-day Siri that runs on the kiosk’s internal computer. It has memory and works for more than the home.</p>
+          <p class="arch-conn">Talks to Home Assistant. Interfaces with OpenClaw.</p>
+          <p class="arch-tag">Experimental</p>
+          <span class="arch-link arch-link--down"><span aria-hidden="true"><span></span><span></span></span></span>
+        </div>
+      </div>
+    </section>
+    <div class="arch-node arch-ha">
+      <p class="arch-name">Home Assistant APIs</p>
+      <p class="arch-desc">Device discovery, states, services, and automations through one surface.</p>
+    </div>
+    <div class="arch-node arch-claw">
+      <p class="arch-name">OpenClaw</p>
+      <p class="arch-desc">The agent the assistant interfaces with for work beyond the home.</p>
+      <span class="arch-link arch-link--side"><span aria-hidden="true"><span></span><span></span></span></span>
+    </div>
+  </div>
+  <ul class="arch-key" role="list">
+    <li><span class="arch-link arch-link--key"><span aria-hidden="true"><span></span><span></span></span></span><span>Arrows run both ways: requests out, results back.</span></li>
+    <li><span class="arch-swatch" aria-hidden="true"></span><span>Dashed outline: experimental.</span></li>
+  </ul>
+  <figcaption id="matterhub-arch-caption">MatterHub system: a Raspberry Pi kiosk running a Linux-based OS I built, with the Web OS UI and Hey Matter, an experimental in-house AI assistant, on it. Both talk to Home Assistant, and the assistant also interfaces with OpenClaw.</figcaption>
+</figure></div>
       </article>
       <article class="detail-row project-detail" id="edge-remover">
         <div>
@@ -110,6 +158,7 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">A Windows systems utility I started at age 11 in middle school.</p>
+
 
           <p>I wrote Windows batch scripts to remove Chromium-based Microsoft Edge and the older Edge UWP package. The scripts used PowerShell and the Windows Registry, offered an optional system restore point, and later gained a graphical interface.</p>
 
@@ -126,6 +175,7 @@
         </div>
         <div class="detail-copy">
           <p class="project-summary">Ran macOS on non-Apple hardware, back when Hackintoshing was still young.</p>
+          <figure class="project-video"><img src="assets/hackintosh-vm.jpg" alt="A photo of a monitor showing macOS 11 on its “Setting Up Your Mac” screen inside a VMware Workstation window on a Windows PC" width="1124" height="760" loading="lazy"><figcaption>macOS 11 setting itself up in VMware Workstation on my Windows PC.</figcaption></figure>
 
           <p>I evaluated and configured the plists that macOS needs to boot on a PC, and worked out how to run it on an NVIDIA GPU. In 2020 I wrote documentation for that setup. It was an older macOS build, but it worked, and it gave me a solid conceptual understanding of how an operating system boots and finds its hardware.</p><p>It built on earlier tinkering: I booted my first virtual machine at age 7.</p>
 
@@ -146,7 +196,6 @@
       </nav>
     </div>
   </footer>
-
 
   <script data-goatcounter="https://joelmanuel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

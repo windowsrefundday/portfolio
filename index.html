@@ -4,86 +4,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#efefed">
   <meta name="description" content="Joel Manuel’s portfolio. AI, software systems, and smart home technology.">
-  <title>About | Joel Manuel</title>
-  <link rel="preload" href="assets/fonts/google-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <title>Joel Manuel | Portfolio</title>
+  <link rel="stylesheet" href="src/styles/font.css">
   <link rel="stylesheet" href="src/styles/base.css">
+  <link rel="stylesheet" href="src/styles/menu.css">
   <link rel="stylesheet" href="src/styles/components.css">
+  <link rel="stylesheet" href="src/styles/button.css">
+  <link rel="stylesheet" href="src/styles/home.css">
   <link rel="stylesheet" href="src/styles/print.css" media="print">
-  <link rel="stylesheet" href="src/styles/hero.css">
+  <script type="module" src="src/menu.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header site-header-hero">
-    <div class="container header-inner">
-      <a href="#content" class="site-name">Joel Manuel</a>
-      <nav aria-label="Primary navigation"><a href="index.html" aria-current="page">About</a><a href="projects.html">Projects</a><a href="resume.html">Résumé</a><a href="contact.html">Contact</a></nav>
-    </div>
-  </header>
-  <main id="content" class="container main-content">
-    <section class="intro" aria-labelledby="intro-title">
-      <div class="intro-backdrop">
-        <img src="assets/portraits/joel-fbla-panorama.webp" width="1983" height="793" alt="Joel Manuel holding his FBLA trophy" fetchpriority="high">
+  <main id="content" class="home">
+    <section class="ts-edition" aria-labelledby="intro-title">
+      <h1 class="title" id="intro-title">Joel Manuel</h1>
+      <p class="context">AI, software systems, and smart home technology. I’m based in Raleigh, NC and open to software engineering internships and research opportunities.</p>
+      <nav class="menu" data-ts-menu aria-label="Primary navigation"><a href="index.html" rel="home" aria-current="page">Joel Manuel</a><a href="projects.html">Projects</a><a href="resume.html">Résumé</a><a href="contact.html" data-ts-keep>Contact</a></nav>
+      <div class="work">
+        <img class="portrait" src="assets/portraits/joel-fbla-panorama.webp" width="1983" height="793" alt="Joel Manuel smiling and holding his FBLA trophy at night" fetchpriority="high">
       </div>
-      <div class="intro-name">
-        <h1 id="intro-title">Joel Manuel</h1>
+      <div class="other">
+        <a href="#warranty-title"><img src="assets/peel-label.jpg" width="1600" height="1040" alt="A sample Peel label: HP warranty active, serial number, model, and expiration date"><span>Peel</span></a>
+        <a href="projects.html#opencat"><img src="assets/opencat-hero.jpg" width="1600" height="1040" alt="OpenCat logo next to a menu where every link carries a short keyboard hint"><span>OpenCat</span></a>
       </div>
-      <div class="intro-copy">
-        <p class="intro-focus">AI, software systems, and smart home technology.</p>
-        <p class="measure">I’m based in Raleigh, NC and open to software engineering internships and research opportunities.</p>
-        <div class="actions">
-          <a href="projects.html" class="button">View projects</a>
-          <a href="assets/joel-resume.pdf" class="button button-secondary">Download résumé</a>
+    </section>
+
+    <div class="ts-flow">
+      <section class="piece-2" aria-labelledby="warranty-title">
+        <img class="mark" src="assets/peel-wordmark.svg" width="308" height="104" alt="Peel">
+        <h2 class="heading" id="warranty-title">From service-tag scan to printed warranty label in about 15 seconds.</h2>
+        <div class="work">
+          <div class="result">
+            <p><span class="number">52.6</span><span class="unit">seconds by hand</span></p>
+            <p><span class="number now">14.9</span><span class="unit">seconds with Peel</span></p>
+          </div>
+          <p class="note">Average per computer for the warranty-labeling step, about 72% less time. The automated average comes from two runs totaling 10 computers. This was a small on-site timing test at Durham VA IT, not a department-wide study.</p>
         </div>
-      </div>
-    </section>
-    <section class="home-section" aria-labelledby="highlights-title">
-      <h2 id="highlights-title">Highlights</h2>
-      <div class="highlights">
-        <div><p class="meta">Education</p><h3>Enloe High School</h3><p>Class of 2028.</p></div>
-        <div><p class="meta">Experience</p><h3><a href="projects.html#warranty-label-printer">IT Intern, Durham VA IT</a></h3><p>Brought on to image computers, I went beyond the assignment and built a scan-to-label warranty tool that cut the average from about 53 to 15 seconds per computer in a small on-site test.</p></div>
-        <div><p class="meta">Leadership</p><h3>Founder &amp; President, AITC</h3><p>Enloe’s AI and Technology Innovation Club. Students build websites, apps, and automations, and the club is now entering hackathons and training members to win them.</p></div>
-        <div><p class="meta">Recognition</p><h3>2nd nationally, FBLA</h3><p>Computer Problem Solving, 2025. Also placed at NC FBLA, TSA, and DECA.</p></div>
-        <div><p class="meta">AI development</p><h3>Building with AI since 2023</h3><p>Daily work with Claude Code and Codex, plus <a href="https://github.com/windowsrefundday/pi-antigravity-auth">pi-antigravity-auth</a>, an extension for the Pi coding agent.</p></div>
-        <div><p class="meta">Community</p><h3><a href="https://fsa-sand.vercel.app/">Future Scholars Association</a></h3><p>Helped build the website for a student-run <mark class="callout">501(c)(3)</mark> that connects donors and volunteers with Title I classrooms in Wake County.</p></div>
-        <div><p class="meta">Certification</p><h3>PCEP, Python Institute</h3><p>Certified Entry-Level Python Programmer, May 2025.</p></div>
-        <div><p class="meta">Current build</p><h3><a href="projects.html#matterhub">MatterHub</a></h3><p>AI smart home system and Raspberry Pi kiosk platform integrating Home Assistant APIs.</p></div>
-      </div>
-    </section>
-    <section class="home-section" aria-labelledby="projects-title">
-      <h2 id="projects-title">Selected projects</h2>
-      <div class="project-index">
-        <article class="project-index-row">
-          <div class="inline-title"><h3><a href="projects.html#warranty-label-printer">Warranty Label Printer</a></h3></div>
-          <p>From service-tag scan to printed warranty label in about 15 seconds.</p>
-        </article>
-        <article class="project-index-row">
-          <div class="inline-title"><h3><a href="projects.html#matterhub">MatterHub</a></h3></div>
-          <p>AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC.</p>
-        </article>
-        <article class="project-index-row">
-          <div class="inline-title"><h3><a href="projects.html#networkly">Networkly</a></h3></div>
-          <p>An early AI-agent-native opportunity finder for students. A startup attempt that didn’t take off.</p>
-        </article>
-        <article class="project-index-row">
-          <div class="inline-title"><h3><a href="projects.html#opencat">OpenCat</a></h3><span class="status">Alpha</span></div>
-          <p>Navigate macOS apps with the keyboard.</p>
-        </article>
-        <article class="project-index-row">
-          <div class="inline-title"><h3><a href="projects.html#horizon">Horizon in one HTML file</a></h3></div>
-          <p>Packaged the Rust-based Horizon Minecraft client, run in the browser with WebAssembly and WebGPU, into a single self-contained HTML file.</p>
-        </article>
-        <article class="project-index-row">
-          <div class="inline-title"><h3><a href="projects.html#edge-remover">Microsoft Edge Remover</a></h3></div>
-          <p>A Windows systems utility I started at age 11 in middle school.</p>
-        </article>
-        <article class="project-index-row">
-          <div class="inline-title"><h3><a href="projects.html#hackintosh">Hackintosh</a></h3></div>
-          <p>Ran macOS on non-Apple hardware, back when Hackintoshing was still young.</p>
-        </article>
-      </div>
-    </section></main>
+      </section>
+
+      <section class="piece-3" aria-labelledby="assignment-title">
+        <h2 class="heading" id="assignment-title">My assignment at Durham VA IT was imaging computers.</h2>
+        <p class="context">While doing that, I kept repeating the same warranty lookup and handwritten label for every machine, so I went beyond the assignment and built a tool that checks the manufacturer’s site and prints the label from one scan. I used AI to generate the code, then tested and tuned the workflow on real computers and the physical printer. The Durham IT team started using the tool. <a href="https://github.com/windowsrefundday/warranty-label-printer">Public GitHub repo</a></p>
+      </section>
+
+      <section class="piece-4" aria-label="OpenCat">
+        <div class="work"><a href="projects.html#opencat"><img src="assets/opencat-hero.jpg" width="1600" height="1040" alt="OpenCat logo next to a menu where every link carries a short keyboard hint" loading="lazy"></a></div>
+        <p class="context"><strong>OpenCat</strong> reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using. It is still in user testing. <a href="mailto:joeljmanuel@gmail.com?subject=OpenCat%20early%20access">Email me to apply for early access</a></p>
+      </section>
+
+      <section class="piece-5" aria-label="MatterHub">
+        <div class="work"><video controls playsinline preload="metadata" poster="assets/matterhub-demo.jpg" src="assets/matterhub-demo.mp4" aria-label="The MatterHub kiosk controlling rooms and devices from its touchscreen."></video></div>
+        <p class="context"><strong>MatterHub</strong> is an AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC, built since July 2025. <strong>I built an entire Linux-based operating system for it.</strong> Core smart-home interactions stay close to the home network, and Home Assistant APIs handle devices, states, services, and automations. <a href="projects.html#matterhub">See how it fits together</a></p>
+      </section>
+
+      <section class="piece-6" aria-label="All projects">
+        <div class="records">
+          <h2 class="range-title">All projects</h2>
+          <ol class="range">
+            <li><a href="projects.html#warranty-label-printer"><span class="range-name">Peel</span><span class="range-date">Summer 2026</span><span class="range-summary">From service-tag scan to printed warranty label in about 15 seconds.</span></a></li>
+            <li><a href="projects.html#opencat"><span class="range-name">OpenCat</span><span class="range-date">2026</span><span class="range-summary">Navigate macOS apps with the keyboard.</span></a></li>
+            <li><a href="projects.html#horizon"><span class="range-name">Horizon in one HTML file</span><span class="range-date">Nov 2026</span><span class="range-summary">Packaged the Rust-based Horizon Minecraft client, run in the browser with WebAssembly and WebGPU, into a single self-contained HTML file.</span></a></li>
+            <li><a href="projects.html#networkly"><span class="range-name">Networkly</span><span class="range-date">Aug 2025 - Feb 2026</span><span class="range-summary">An early AI-agent-native opportunity finder for students. A startup attempt that didn’t take off.</span></a></li>
+            <li><a href="projects.html#matterhub"><span class="range-name">MatterHub</span><span class="range-date">Jul 2025 - Present</span><span class="range-summary">AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC, running a Linux-based operating system I built.</span></a></li>
+            <li><a href="projects.html#edge-remover"><span class="range-name">Microsoft Edge Remover</span><span class="range-date">2021–22</span><span class="range-summary">A Windows systems utility I started at age 11 in middle school.</span></a></li>
+            <li><a href="projects.html#hackintosh"><span class="range-name">Hackintosh</span><span class="range-date">2020</span><span class="range-summary">Ran macOS on non-Apple hardware, back when Hackintoshing was still young.</span></a></li>
+          </ol>
+        </div>
+        <figure class="work">
+          <img src="assets/edge-remover.png" width="521" height="197" alt="The Edge Remover window with buttons to remove Edge Chromium, Edge UWP, or both, and to create a system restore point" loading="lazy">
+          <figcaption>The original Edge Remover screenshot, from the Windows utility I started at age 11.</figcaption>
+        </figure>
+      </section>
+
+      <section class="piece-7" aria-labelledby="credits-title">
+        <h2 class="heading" id="credits-title">Recognition and leadership</h2>
+        <div class="records credits">
+        <div class="credit"><h3>2nd nationally, FBLA</h3><p>Computer Problem Solving, 2025. Also placed at NC FBLA, TSA, and DECA.</p></div>
+        <div class="credit"><h3>Founder &amp; President, AITC</h3><p>Enloe’s AI and Technology Innovation Club. Students build websites, apps, and automations, and the club is now entering hackathons and training members to win them.</p></div>
+        <div class="credit"><h3>Future Scholars Association</h3><p>Helped build the website for a student-run 501(c)(3) that connects donors and volunteers with Title I classrooms in Wake County. <a href="https://fsa-sand.vercel.app/">fsa-sand.vercel.app</a></p></div>
+        <div class="credit"><h3>Building with AI since 2023</h3><p>Daily work with Claude Code and Codex, plus <a href="https://github.com/windowsrefundday/pi-antigravity-auth">pi-antigravity-auth</a>, an extension for the Pi coding agent.</p></div>
+        <div class="credit"><h3>PCEP, Python Institute</h3><p>Certified Entry-Level Python Programmer, May 2025.</p></div>
+        <div class="credit"><h3>Enloe High School</h3><p>Class of 2028.</p></div>
+        </div>
+      </section>
+
+      <section class="piece-8" aria-labelledby="contact-title">
+        <h2 class="heading" id="contact-title">Open to internships and research.</h2>
+        <p class="context">Software engineering internships, AI and machine learning research, Systems and infrastructure engineering, Smart home and IoT, Open source collaboration. I usually reply within about 24 hours.</p>
+        <div class="action">
+          <a href="mailto:joeljmanuel@gmail.com?subject=Portfolio%20contact" class="ts-button">joeljmanuel@gmail.com</a>
+          <p class="more"><a href="contact.html">Write a message</a> · <a href="assets/joel-resume.pdf">Download résumé</a></p>
+        </div>
+      </section>
+    </div></main>
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>Joel Manuel · Raleigh, NC</span>
@@ -95,7 +111,6 @@
       </nav>
     </div>
   </footer>
-  <script type="module" src="src/hero-nav.mjs"></script>
 
   <script data-goatcounter="https://joelmanuel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

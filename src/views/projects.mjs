@@ -1,4 +1,5 @@
 import { escapeHtml as html, jumpLinks, link, list, pageHeader } from "../layout.mjs";
+import { architecture } from "./architecture.mjs";
 
 export function projectPage(projects) {
   return `${pageHeader("Projects", "Software I’ve built, from smart home systems to native apps and browser tooling.")}
@@ -11,6 +12,7 @@ export function projectPage(projects) {
         </div>
         <div class="detail-copy">
           <p class="project-summary">${html(project.summary)}</p>
+          ${project.image ? `<figure class="project-video"><img src="${html(project.image.src)}" alt="${html(project.image.alt)}" width="${project.image.width}" height="${project.image.height}" loading="lazy"><figcaption>${html(project.image.caption)}</figcaption></figure>` : ""}
           ${project.video ? `<figure class="project-video"><video controls playsinline preload="metadata" poster="${html(project.video.poster)}" src="${html(project.video.src)}" aria-label="${html(project.video.caption)}"></video><figcaption>${html(project.video.caption)}</figcaption></figure>` : ""}
           ${project.details.map((detail) => `<p>${html(detail)}</p>`).join("")}
           ${project.points.length ? list(project.points, ({ label, detail }) => `<strong>${html(label)}.</strong> ${html(detail)}`) : ""}
@@ -18,6 +20,7 @@ export function projectPage(projects) {
         <div class="project-resources">
           <p class="technology"><strong>Technology</strong> ${html(project.technologies.join(", "))}</p>
           ${project.links.length ? list(project.links, ({ label, href }) => link(label, href), "link-list") : ""}
-        </div>
+        </div>${project.id === "matterhub" ? `
+        <div class="project-figure">${architecture()}</div>` : ""}
       </article>`).join("")}</div>`;
 }
