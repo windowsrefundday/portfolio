@@ -79,6 +79,8 @@ export function layout(page, meta, body, script = "") {
   <meta name="twitter:image" content="${escapeHtml(site.ogImage)}">
   <meta name="twitter:image:alt" content="${escapeHtml(site.ogImageAlt)}">
   <title>${escapeHtml(title)}</title>${serializedLd}
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="src/styles/font.css">
   <link rel="stylesheet" href="src/styles/base.css">
   <link rel="stylesheet" href="src/styles/menu.css">

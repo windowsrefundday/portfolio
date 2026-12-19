@@ -50,11 +50,11 @@
       }
     ],
     "image": {
-      "src": "assets/peel-label.jpg",
+      "src": "assets/peel-label.webp",
       "alt": "A sample Peel label: HP warranty active, serial number, model, and expiration date",
       "caption": "A sample label in Peel’s 3 × 1 inch warranty layout. The serial number, model and dates are made up.",
-      "width": 1600,
-      "height": 1040
+      "width": 1000,
+      "height": 650
     },
     "quote": {
       "paragraphs": [
@@ -70,7 +70,7 @@
     "summary": "Navigate macOS apps with the keyboard.",
     "video": {
       "src": "assets/opencat-demo.mp4",
-      "poster": "assets/opencat-hero.jpg",
+      "poster": "assets/opencat-hero.webp",
       "caption": "OpenCat labeling the clickable controls in Safari with short keyboard hints."
     },
     "details": [
@@ -119,9 +119,9 @@
       }
     ],
     "image": {
-      "src": "assets/horizon-title.jpg",
-      "width": 1600,
-      "height": 1040,
+      "src": "assets/horizon-title.webp",
+      "width": 1200,
+      "height": 780,
       "alt": "The word Horizon in large white letters over a blurred, blocky landscape",
       "caption": "Horizon, Minecraft in one HTML file."
     }
@@ -170,7 +170,7 @@
     "summary": "AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC, running a Linux-based operating system I built.",
     "video": {
       "src": "assets/matterhub-demo.mp4",
-      "poster": "assets/matterhub-demo.jpg",
+      "poster": "assets/matterhub-demo.webp",
       "caption": "The MatterHub kiosk controlling rooms and devices from its touchscreen."
     },
     "details": [],
@@ -248,7 +248,7 @@
     ],
     "links": [],
     "image": {
-      "src": "assets/hackintosh-vm.jpg",
+      "src": "assets/hackintosh-vm.webp",
       "width": 1124,
       "height": 760,
       "alt": "A photo of a monitor showing macOS 11 on its “Setting Up Your Mac” screen inside a VMware Workstation window on a Windows PC",

@@ -28,14 +28,14 @@ export function about(projects) {
         <img class="portrait" src="assets/portraits/joel-fbla-panorama.webp" width="1983" height="793" alt="Joel Manuel smiling and holding his FBLA trophy at night" fetchpriority="high">
       </div>
       <div class="other">
-        <a href="#warranty-title"><img src="assets/peel-label.jpg" width="1600" height="1040" alt="A sample Peel label: HP warranty active, serial number, model, and expiration date"><span>Peel</span></a>
-        <a href="${projectUrl(opencat)}"><img src="assets/opencat-hero.jpg" width="1600" height="1040" alt="OpenCat logo next to a menu where every link carries a short keyboard hint"><span>OpenCat</span></a>
+        <a href="#warranty-title"><img src="assets/peel-label.webp" width="1000" height="650" alt="A sample Peel label: HP warranty active, serial number, model, and expiration date" loading="lazy"><span>Peel</span></a>
+        <a href="${projectUrl(opencat)}"><img src="assets/opencat-hero.webp" width="1200" height="780" alt="OpenCat logo next to a menu where every link carries a short keyboard hint" loading="lazy"><span>OpenCat</span></a>
       </div>
     </section>
 
     <div class="ts-flow">
       <section class="piece-2" aria-labelledby="warranty-title">
-        <img class="mark" src="assets/peel-wordmark.svg" width="308" height="104" alt="Peel">
+        <img class="mark" src="assets/peel-wordmark.svg" width="308" height="104" alt="Peel" loading="lazy">
         <h2 class="heading" id="warranty-title">From service-tag scan to printed warranty label in about 15 seconds.</h2>
         <div class="work">
           <div class="result">
@@ -45,7 +45,7 @@ export function about(projects) {
           <p class="note">Average per computer for the warranty-labeling step, about 72% less time. The automated average comes from two runs totaling 10 computers. This was a small on-site timing test at Durham VA IT, not a department-wide study.</p>
           <div class="peel-demo">
             <figure class="peel-photo">
-              <img src="assets/peel-scan.jpg" width="960" height="1209" alt="A hand holding a barcode scanner with its green light on, resting on a stack of desktop computers, with the label printer on a shelf behind it" loading="lazy">
+              <img src="assets/peel-scan.webp" width="800" height="1008" alt="A hand holding a barcode scanner with its green light on, resting on a stack of desktop computers, with the label printer on a shelf behind it" loading="lazy">
               <figcaption>Scanning a computer’s service tag at Durham VA IT. I blurred the asset labels.</figcaption>
             </figure>
             <figure class="peel-output">
@@ -75,12 +75,12 @@ ENTITLEMENTS:
       </section>
 
       <section class="piece-4" aria-label="OpenCat">
-        <div class="work"><a href="${projectUrl(opencat)}"><img src="assets/opencat-hero.jpg" width="1600" height="1040" alt="OpenCat logo next to a menu where every link carries a short keyboard hint" loading="lazy"></a></div>
+        <div class="work"><a href="${projectUrl(opencat)}"><img src="assets/opencat-hero.webp" width="1200" height="780" alt="OpenCat logo next to a menu where every link carries a short keyboard hint" loading="lazy"></a></div>
         <p class="context"><strong>OpenCat</strong> reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using. It is still in user testing. ${link("Email me to apply for early access", `mailto:${site.email}?subject=OpenCat%20early%20access`)}</p>
       </section>
 
       <section class="piece-5" aria-label="MatterHub">
-        <div class="work"><video controls playsinline preload="metadata" poster="assets/matterhub-demo.jpg" src="assets/matterhub-demo.mp4" aria-label="The MatterHub kiosk controlling rooms and devices from its touchscreen."></video></div>
+        <div class="work"><video controls playsinline preload="metadata" poster="assets/matterhub-demo.webp" src="assets/matterhub-demo.mp4" aria-label="The MatterHub kiosk controlling rooms and devices from its touchscreen."></video></div>
         <p class="context"><strong>MatterHub</strong> is an AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC, built since July 2025. <strong>I built an entire Linux-based operating system for it.</strong> Core smart-home interactions stay close to the home network, and Home Assistant APIs handle devices, states, services, and automations. ${link("See how it fits together", "projects.html#matterhub")}</p>
       </section>
 
