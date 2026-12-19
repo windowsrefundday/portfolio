@@ -96,12 +96,12 @@
     "linkedList": [
       {
         "label": "Peel",
-        "href": "projects.html#warranty-label-printer",
+        "href": "peel/",
         "detail": "Scan-to-label warranty tool built for Durham VA IT."
       },
       {
         "label": "MatterHub",
-        "href": "projects.html#matterhub",
+        "href": "matterhub/",
         "detail": "Raspberry Pi and Home Assistant smart-home kiosk."
       },
       {
@@ -111,12 +111,12 @@
       },
       {
         "label": "OpenCat",
-        "href": "projects.html#opencat",
+        "href": "opencat/",
         "detail": "Native macOS keyboard navigation in Swift and AppKit."
       },
       {
         "label": "Horizon in one HTML file",
-        "href": "projects.html#horizon",
+        "href": "horizon/",
         "detail": "Rust/WebAssembly and WebGPU packaging pipeline with offline saves."
       },
       {

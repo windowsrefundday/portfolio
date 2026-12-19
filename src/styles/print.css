@@ -31,6 +31,7 @@
   .footer-inner a, .link-list a { min-height: 0; display: inline; }
   .skill-list li { font-size: inherit; }
   .print-only { display: inline; }
+  .no-print { display: none !important; }
   a { color: #111; text-decoration: none; }
   ul { margin: 2pt 0 0 14pt; padding: 0; }
   .skill-list { display: flex; flex-wrap: wrap; gap: 4pt; margin: 3pt 0 0; padding: 0; list-style: none; }

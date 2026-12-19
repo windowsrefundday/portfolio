@@ -1,3 +1,4 @@
+import { projectSlugs } from "../content/site.mjs";
 import { endorsement, escapeHtml as html, jumpLinks, link, list, pageHeader } from "../layout.mjs";
 import { architecture } from "./architecture.mjs";
 
@@ -8,7 +9,7 @@ export function projectPage(projects) {
       <article class="detail-row project-detail" id="${project.id}">
         <div>
           <p class="meta">${html(project.date)}</p>
-          <div class="inline-title"><h2>${html(project.title)}</h2>${project.status ? `<span class="status">${html(project.status)}</span>` : ""}</div>
+          <div class="inline-title"><h2>${projectSlugs[project.id] ? link(project.title, `${projectSlugs[project.id]}/`) : html(project.title)}</h2>${project.status ? `<span class="status">${html(project.status)}</span>` : ""}</div>
         </div>
         <div class="detail-copy">
           <p class="project-summary">${html(project.summary)}</p>
@@ -20,7 +21,10 @@ export function projectPage(projects) {
         </div>
         <div class="project-resources">
           <p class="technology"><strong>Technology</strong> ${html(project.technologies.join(", "))}</p>
-          ${project.links.length ? list(project.links, ({ label, href }) => link(label, href), "link-list") : ""}
+          ${project.links.length || projectSlugs[project.id] ? list([
+            ...(projectSlugs[project.id] ? [{ label: `Full ${project.title} page`, href: `${projectSlugs[project.id]}/` }] : []),
+            ...project.links,
+          ], ({ label, href }) => link(label, href), "link-list") : ""}
         </div>${project.id === "matterhub" ? `
         <div class="project-figure">${architecture()}</div>` : ""}
       </article>`).join("")}</div>`;

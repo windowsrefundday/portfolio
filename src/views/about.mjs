@@ -1,7 +1,7 @@
-import { opportunities, site } from "../content/site.mjs";
+import { opportunities, projectHref, site } from "../content/site.mjs";
 import { endorsement, escapeHtml as html, link, primaryNav } from "../layout.mjs";
 
-const projectUrl = (project) => `projects.html#${project.id}`;
+const projectUrl = (project) => projectHref(project);
 
 function recognition() {
   return [
@@ -81,7 +81,7 @@ ENTITLEMENTS:
 
       <section class="piece-5" aria-label="MatterHub">
         <div class="work"><video controls playsinline preload="metadata" poster="assets/matterhub-demo.webp" src="assets/matterhub-demo.mp4" aria-label="The MatterHub kiosk controlling rooms and devices from its touchscreen."></video></div>
-        <p class="context"><strong>MatterHub</strong> is an AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC, built since July 2025. <strong>I built an entire Linux-based operating system for it.</strong> Core smart-home interactions stay close to the home network, and Home Assistant APIs handle devices, states, services, and automations. ${link("See how it fits together", "projects.html#matterhub")}</p>
+        <p class="context"><strong>MatterHub</strong> is an AI smart home system and Raspberry Pi kiosk platform for TiE Young Entrepreneurs NC, built since July 2025. <strong>I built an entire Linux-based operating system for it.</strong> Core smart-home interactions stay close to the home network, and Home Assistant APIs handle devices, states, services, and automations. ${link("See how it fits together", "matterhub/")}</p>
       </section>
 
       <section class="piece-6" aria-label="All projects">

@@ -1,10 +1,11 @@
 export const site = {
   name: "Joel Manuel",
   origin: "https://joelmanuel.me",
-  baseUrl: "https://joelmanuel.me/portfolio",
-  ogImage: "https://joelmanuel.me/portfolio/assets/og-image.jpg",
+  baseUrl: "https://joelmanuel.me",
+  ogImage: "https://joelmanuel.me/assets/og-image.jpg",
   ogImageAlt: "Joel Manuel — AI, software systems, and smart home technology, Raleigh, NC",
   twitterHandle: "@WindowsRefundDay",
+  googleVerification: "-g2jeWbgAHF8_in9WAlmQaQ17kviI2ONz7dUZpWlw5M",
   location: "Raleigh, North Carolina, USA",
   city: "Raleigh",
   region: "NC",
@@ -20,6 +21,19 @@ export const site = {
   website: { label: "joelmanuel.me", href: "https://joelmanuel.me/" },
   resume: "assets/joel-resume.pdf",
 };
+
+export const projectSlugs = {
+  "warranty-label-printer": "peel",
+  opencat: "opencat",
+  horizon: "horizon",
+  matterhub: "matterhub",
+};
+
+export function projectHref(projectOrId, prefix = "") {
+  const id = typeof projectOrId === "string" ? projectOrId : projectOrId.id;
+  const slug = projectSlugs[id];
+  return slug ? `${prefix}${slug}/` : `${prefix}projects.html#${id}`;
+}
 
 export const pages = [
   { id: "about", title: "About", path: "index.html" },
