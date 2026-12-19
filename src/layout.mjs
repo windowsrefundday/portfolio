@@ -17,6 +17,10 @@ export function list(items, render = escapeHtml, className = "") {
   ).join("")}</ul>`;
 }
 
+export function endorsement({ paragraphs, attribution }) {
+  return `<figure class="endorsement"><blockquote>${paragraphs.map((text) => `<p>${escapeHtml(text)}</p>`).join("")}</blockquote><figcaption>${escapeHtml(attribution)}</figcaption></figure>`;
+}
+
 export function jumpLinks(items, label) {
   return `<nav class="jump-links" aria-label="${label}">${items.map(
     ({ id, title }) => link(title, `#${id}`),

@@ -111,3 +111,13 @@ button.button { font: inherit; font-weight: 590; }
 @media (max-width: 480px) {
   .contact-list > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
+
+.endorsement {
+  margin: clamp(1.75rem, 3.5vw, 3.5rem) 0 0;
+  padding-inline-start: clamp(1rem, 2vw, 1.75rem);
+  border-inline-start: 3px solid var(--accent);
+  max-inline-size: 46rem;
+}
+.endorsement blockquote { margin: 0; }
+.endorsement blockquote p { margin: 0 0 .75rem; font-size: clamp(1.15rem, 2vw, 1.55rem); line-height: 1.4; }
+.endorsement figcaption { color: var(--muted); font-size: .92rem; line-height: 1.45; overflow-wrap: anywhere; }

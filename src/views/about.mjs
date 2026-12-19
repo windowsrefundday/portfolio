@@ -1,5 +1,5 @@
 import { opportunities, site } from "../content/site.mjs";
-import { escapeHtml as html, link, primaryNav } from "../layout.mjs";
+import { endorsement, escapeHtml as html, link, primaryNav } from "../layout.mjs";
 
 const projectUrl = (project) => `projects.html#${project.id}`;
 
@@ -18,6 +18,7 @@ function recognition() {
 export function about(projects) {
   const byId = Object.fromEntries(projects.map((project) => [project.id, project]));
   const { opencat } = byId;
+  const peel = byId["warranty-label-printer"];
   return `
     <section class="ts-edition" aria-labelledby="intro-title">
       <h1 class="title" id="intro-title">${site.name}</h1>
@@ -42,12 +43,35 @@ export function about(projects) {
             <p><span class="number now">14.9</span><span class="unit">seconds with Peel</span></p>
           </div>
           <p class="note">Average per computer for the warranty-labeling step, about 72% less time. The automated average comes from two runs totaling 10 computers. This was a small on-site timing test at Durham VA IT, not a department-wide study.</p>
+          <div class="peel-demo">
+            <figure class="peel-photo">
+              <img src="assets/peel-scan.jpg" width="960" height="1209" alt="A hand holding a barcode scanner with its green light on, resting on a stack of desktop computers, with the label printer on a shelf behind it" loading="lazy">
+              <figcaption>Scanning a computer’s service tag at Durham VA IT. I blurred the asset labels.</figcaption>
+            </figure>
+            <figure class="peel-output">
+              <pre aria-label="Example Peel terminal output for a computer with an active warranty">MODEL    : HP SAMPLE MODEL 001
+TAG / SN : MXLSAMPLE01
+STATUS   : [ACTIVE WARRANTY]
+START    : June 14, 2025
+EXPIRES  : June 14, 2028
+SOURCE   : VERIFIED LIVE (Vendor Portal)
+--------------------------------------
+ENTITLEMENTS:
+ * Onsite hardware service
+ * Defective Media Retention
+--------------------------------------
+[LABEL PRINTED] sent to: TSC MB341
+[TSC MB341 (300 dpi)] Scan Barcode &gt;</pre>
+              <figcaption>The screen after a scan, then the label prints. This example’s serial number, model and dates are made up.</figcaption>
+            </figure>
+          </div>
+          ${endorsement(peel.quote)}
         </div>
       </section>
 
       <section class="piece-3" aria-labelledby="assignment-title">
         <h2 class="heading" id="assignment-title">My assignment at Durham VA IT was imaging computers.</h2>
-        <p class="context">While doing that, I kept repeating the same warranty lookup and handwritten label for every machine, so I went beyond the assignment and built a tool that checks the manufacturer’s site and prints the label from one scan. I used AI to generate the code, then tested and tuned the workflow on real computers and the physical printer. The Durham IT team started using the tool. ${link("Public GitHub repo", "https://github.com/windowsrefundday/warranty-label-printer")}</p>
+        <p class="context">While doing that, I kept repeating the same warranty lookup and handwritten label for every machine, so I went beyond the assignment and built a tool that checks the manufacturer’s site and prints the label from one scan. I used AI to generate the code, then tested and tuned the workflow on real computers and the physical printer. ${link("Public GitHub repo", "https://github.com/windowsrefundday/warranty-label-printer")}</p>
       </section>
 
       <section class="piece-4" aria-label="OpenCat">

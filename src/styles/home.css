@@ -267,6 +267,29 @@
 .result .unit { font-size: 1rem; color: var(--muted); }
 .note { max-inline-size: 60ch; margin-top: clamp(1rem, 2vw, 2rem); color: var(--muted); font-size: 1rem; line-height: 1.5; }
 
+.peel-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(1.5rem, 3vw, 3.5rem);
+  align-items: start;
+  margin-top: clamp(2rem, 4vw, 4.5rem);
+}
+.peel-demo figure { margin: 0; }
+.peel-demo figcaption { margin-top: .75rem; color: var(--muted); font-size: .9rem; line-height: 1.45; max-inline-size: 52ch; }
+.peel-photo img { display: block; inline-size: 100%; block-size: auto; }
+.peel-output pre {
+  margin: 0;
+  padding: clamp(1rem, 2.2vw, 2rem);
+  background: var(--night);
+  color: var(--paper);
+  font: 400 clamp(.72rem, 1.25vw, .95rem)/1.7 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .peel-demo { grid-template-columns: minmax(0, 1fr); }
+}
+
 .range { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .range li { margin: 0; border-bottom: 1px solid var(--rule); }
 .range a {
@@ -299,7 +322,8 @@
   .ts-flow > * > .heading { font-size: clamp(1.2rem, 5.4vw, 1.9rem); }
   .range a { grid-template-columns: minmax(0, 1fr); }
   .credits { grid-template-columns: minmax(0, 1fr); }
-  .ts-flow > .piece-2 { grid-template-areas: "heading heading heading heading" "work work work work"; }
+  .ts-flow > .piece-2 { grid-template-areas: "mark mark mark mark" "heading heading heading heading" "work work work work"; }
+  .ts-flow > .piece-2 > .mark { grid-area: mark; inline-size: min(60%, 12rem); block-size: auto; }
   .ts-flow > .piece-3 { grid-template-areas: "heading heading heading heading" "context context context context"; }
   .ts-flow > .piece-4, .ts-flow > .piece-5 { grid-template-areas: "work work work work" "context context context context"; }
   .ts-edition > .work .portrait { aspect-ratio: 5 / 4; max-block-size: none; object-position: 86% 22%; }

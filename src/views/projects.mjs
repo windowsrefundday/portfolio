@@ -1,4 +1,4 @@
-import { escapeHtml as html, jumpLinks, link, list, pageHeader } from "../layout.mjs";
+import { endorsement, escapeHtml as html, jumpLinks, link, list, pageHeader } from "../layout.mjs";
 import { architecture } from "./architecture.mjs";
 
 export function projectPage(projects) {
@@ -15,6 +15,7 @@ export function projectPage(projects) {
           ${project.image ? `<figure class="project-video"><img src="${html(project.image.src)}" alt="${html(project.image.alt)}" width="${project.image.width}" height="${project.image.height}" loading="lazy"><figcaption>${html(project.image.caption)}</figcaption></figure>` : ""}
           ${project.video ? `<figure class="project-video"><video controls playsinline preload="metadata" poster="${html(project.video.poster)}" src="${html(project.video.src)}" aria-label="${html(project.video.caption)}"></video><figcaption>${html(project.video.caption)}</figcaption></figure>` : ""}
           ${project.details.map((detail) => `<p>${html(detail)}</p>`).join("")}
+          ${project.quote ? endorsement(project.quote) : ""}
           ${project.points.length ? list(project.points, ({ label, detail }) => `<strong>${html(label)}.</strong> ${html(detail)}`) : ""}
         </div>
         <div class="project-resources">

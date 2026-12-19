@@ -55,6 +55,12 @@
       "caption": "A sample label in Peel’s 3 × 1 inch warranty layout. The serial number, model and dates are made up.",
       "width": 1600,
       "height": 1040
+    },
+    "quote": {
+      "paragraphs": [
+        "[The script] was very beneficial to the organization and has already helped us save time."
+      ],
+      "attribution": "Supervisory IT specialist, VA IT. By email, August 2026."
     }
   },
   {
