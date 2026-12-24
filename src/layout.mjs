@@ -17,6 +17,10 @@ export function list(items, render = escapeHtml, className = "") {
   ).join("")}</ul>`;
 }
 
+export function projectVideo({ src, poster, caption, loop }, prefix = "") {
+  return `<figure class="project-video"><video controls playsinline ${loop ? "muted loop " : ""}preload="${loop ? "none" : "metadata"}" poster="${prefix}${escapeHtml(poster)}" src="${prefix}${escapeHtml(src)}" aria-label="${escapeHtml(caption)}"></video><figcaption>${escapeHtml(caption)}</figcaption></figure>`;
+}
+
 export function endorsement({ paragraphs, attribution }) {
   return `<figure class="endorsement"><blockquote>${paragraphs.map((text) => `<p>${escapeHtml(text)}</p>`).join("")}</blockquote><figcaption>${escapeHtml(attribution)}</figcaption></figure>`;
 }
@@ -118,7 +122,7 @@ export function layout(page, meta, body, script = "") {
       </nav>
     </div>
   </footer>
-  ${script ? `<script type="module" src="${prefix}${script}"></script>` : ""}
+  ${script ? `<script type="module" src="${prefix}${script}"></script>` : ""}${body.includes(" muted loop ") ? `<script type="module" src="${prefix}src/loops.js"></script>` : ""}
   <script data-goatcounter="https://joelmanuel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

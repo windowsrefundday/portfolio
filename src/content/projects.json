@@ -69,10 +69,30 @@
     "date": "2026",
     "summary": "Navigate macOS apps with the keyboard.",
     "video": {
-      "src": "assets/pounce-demo.mp4",
+      "src": "assets/pounce-click.mp4",
       "poster": "assets/pounce-hero.webp",
-      "caption": "Pounce labeling the clickable controls in Safari with short keyboard hints."
+      "loop": true,
+      "caption": "Press the shortcut, type a letter, and Pounce clicks it."
     },
+    "moreVideos": [
+      {
+        "src": "assets/pounce-scroll.mp4",
+        "poster": "assets/pounce-scroll-poster.webp",
+        "loop": true,
+        "caption": "Hold ⇧⌘J or ⇧⌘K to scroll."
+      },
+      {
+        "src": "assets/pounce-chain.mp4",
+        "poster": "assets/pounce-chain-poster.webp",
+        "loop": true,
+        "caption": "Chain mode keeps the letters up between clicks."
+      },
+      {
+        "src": "assets/pounce-demo.mp4",
+        "poster": "assets/pounce-demo-poster.webp",
+        "caption": "A screen recording of Pounce in Safari, without the paws."
+      }
+    ],
     "details": [
       "Pounce reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.",
       "Pounce is still in user testing."

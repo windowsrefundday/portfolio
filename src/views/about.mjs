@@ -29,7 +29,7 @@ export function about(projects) {
       </div>
       <div class="other">
         <a href="#warranty-title"><img src="assets/peel-label.webp" width="1000" height="650" alt="A sample Peel label: HP warranty active, serial number, model, and expiration date" loading="lazy"><span>Peel</span></a>
-        <a href="${projectUrl(pounce)}"><img src="assets/pounce-hero.webp" width="1200" height="780" alt="Pounce logo next to a menu where every link carries a short keyboard hint" loading="lazy"><span>Pounce</span></a>
+        <a href="${projectUrl(pounce)}"><img src="assets/pounce-hero.webp" width="1200" height="780" alt="Two black cat paws framing a music player where every button carries a letter" loading="lazy"><span>Pounce</span></a>
       </div>
     </section>
 
@@ -75,7 +75,7 @@ ENTITLEMENTS:
       </section>
 
       <section class="piece-4" aria-label="Pounce">
-        <div class="work"><a href="${projectUrl(pounce)}"><img src="assets/pounce-hero.webp" width="1200" height="780" alt="Pounce logo next to a menu where every link carries a short keyboard hint" loading="lazy"></a></div>
+        <div class="work"><a href="${projectUrl(pounce)}"><img src="assets/pounce-hero.webp" width="1200" height="780" alt="Two black cat paws framing a music player where every button carries a letter" loading="lazy"></a></div>
         <p class="context"><strong>Pounce</strong> reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using. It is still in user testing. ${link("Email me to apply for early access", `mailto:${site.email}?subject=Pounce%20early%20access`)}</p>
       </section>
 
