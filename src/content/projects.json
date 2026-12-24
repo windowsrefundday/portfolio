@@ -64,18 +64,18 @@
     }
   },
   {
-    "id": "opencat",
-    "title": "OpenCat",
+    "id": "pounce",
+    "title": "Pounce",
     "date": "2026",
     "summary": "Navigate macOS apps with the keyboard.",
     "video": {
-      "src": "assets/opencat-demo.mp4",
-      "poster": "assets/opencat-hero.webp",
-      "caption": "OpenCat labeling the clickable controls in Safari with short keyboard hints."
+      "src": "assets/pounce-demo.mp4",
+      "poster": "assets/pounce-hero.webp",
+      "caption": "Pounce labeling the clickable controls in Safari with short keyboard hints."
     },
     "details": [
-      "OpenCat reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.",
-      "OpenCat is still in user testing."
+      "Pounce reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using.",
+      "Pounce is still in user testing."
     ],
     "points": [],
     "technologies": [
@@ -86,7 +86,7 @@
     "links": [
       {
         "label": "Email me to apply for early access",
-        "href": "mailto:joeljmanuel@gmail.com?subject=OpenCat%20early%20access"
+        "href": "mailto:joeljmanuel@gmail.com?subject=Pounce%20early%20access"
       }
     ],
     "status": "Alpha"

@@ -24,7 +24,7 @@ export const site = {
 
 export const projectSlugs = {
   "warranty-label-printer": "peel",
-  opencat: "opencat",
+  pounce: "pounce",
   horizon: "horizon",
   matterhub: "matterhub",
 };

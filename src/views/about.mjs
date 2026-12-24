@@ -17,7 +17,7 @@ function recognition() {
 
 export function about(projects) {
   const byId = Object.fromEntries(projects.map((project) => [project.id, project]));
-  const { opencat } = byId;
+  const { pounce } = byId;
   const peel = byId["warranty-label-printer"];
   return `
     <section class="ts-edition" aria-labelledby="intro-title">
@@ -29,7 +29,7 @@ export function about(projects) {
       </div>
       <div class="other">
         <a href="#warranty-title"><img src="assets/peel-label.webp" width="1000" height="650" alt="A sample Peel label: HP warranty active, serial number, model, and expiration date" loading="lazy"><span>Peel</span></a>
-        <a href="${projectUrl(opencat)}"><img src="assets/opencat-hero.webp" width="1200" height="780" alt="OpenCat logo next to a menu where every link carries a short keyboard hint" loading="lazy"><span>OpenCat</span></a>
+        <a href="${projectUrl(pounce)}"><img src="assets/pounce-hero.webp" width="1200" height="780" alt="Pounce logo next to a menu where every link carries a short keyboard hint" loading="lazy"><span>Pounce</span></a>
       </div>
     </section>
 
@@ -74,9 +74,9 @@ ENTITLEMENTS:
         <p class="context">While doing that, I kept repeating the same warranty lookup and handwritten label for every machine, so I went beyond the assignment and built a tool that checks the manufacturer’s site and prints the label from one scan. I used AI to generate the code, then tested and tuned the workflow on real computers and the physical printer. ${link("Public GitHub repo", "https://github.com/windowsrefundday/warranty-label-printer")}</p>
       </section>
 
-      <section class="piece-4" aria-label="OpenCat">
-        <div class="work"><a href="${projectUrl(opencat)}"><img src="assets/opencat-hero.webp" width="1200" height="780" alt="OpenCat logo next to a menu where every link carries a short keyboard hint" loading="lazy"></a></div>
-        <p class="context"><strong>OpenCat</strong> reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using. It is still in user testing. ${link("Email me to apply for early access", `mailto:${site.email}?subject=OpenCat%20early%20access`)}</p>
+      <section class="piece-4" aria-label="Pounce">
+        <div class="work"><a href="${projectUrl(pounce)}"><img src="assets/pounce-hero.webp" width="1200" height="780" alt="Pounce logo next to a menu where every link carries a short keyboard hint" loading="lazy"></a></div>
+        <p class="context"><strong>Pounce</strong> reads the focused window’s accessibility hierarchy and labels clickable controls with short keyboard hints. Its overlay keeps focus in the app you’re using. It is still in user testing. ${link("Email me to apply for early access", `mailto:${site.email}?subject=Pounce%20early%20access`)}</p>
       </section>
 
       <section class="piece-5" aria-label="MatterHub">

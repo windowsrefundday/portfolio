@@ -125,8 +125,8 @@ const content = {
   ],
   projects: [
     {
-      title: "Projects — Joel Manuel | Peel, OpenCat, MatterHub & Horizon",
-      description: "Engineering projects by Joel Manuel: Peel warranty label automation, OpenCat macOS keyboard navigation, MatterHub Linux smart-home kiosk, and Horizon.",
+      title: "Projects — Joel Manuel | Peel, Pounce, MatterHub & Horizon",
+      description: "Engineering projects by Joel Manuel: Peel warranty label automation, Pounce macOS keyboard navigation, MatterHub Linux smart-home kiosk, and Horizon.",
       canonical: `${site.baseUrl}/projects.html`,
       jsonLd: {
         "@context": "https://schema.org",
@@ -223,14 +223,14 @@ const content = {
 
 const projectTitles = {
   "warranty-label-printer": "Peel — Warranty Label Printer by Joel Manuel",
-  opencat: "OpenCat — macOS Keyboard Navigation by Joel Manuel",
+  pounce: "Pounce — macOS Keyboard Navigation by Joel Manuel",
   horizon: "Horizon in One HTML File — by Joel Manuel",
   matterhub: "MatterHub — Custom Linux Smart Home OS by Joel Manuel",
 };
 
 const projectDescriptions = {
   "warranty-label-printer": "Peel turns a service-tag barcode scan into a verified HP or Lenovo warranty lookup and printed label on a TSC MB341, cutting labeling time from 52.6 s to 14.9 s.",
-  opencat: "OpenCat is a native macOS keyboard navigation app in Swift 6 and AppKit by Joel Manuel that labels clickable controls with short accessibility hint badges.",
+  pounce: "Pounce is a native macOS keyboard navigation app in Swift 6 and AppKit by Joel Manuel that labels clickable controls with short accessibility hint badges.",
   horizon: "Horizon in one HTML file bundles the Rust, WebAssembly, and WebGPU Minecraft Java client into a self-contained offline HTML build with JSPI and IndexedDB saves.",
   matterhub: "MatterHub is an AI smart home system and Raspberry Pi kiosk running a custom Linux-based OS, Home Assistant APIs, and Hey Matter, built by Joel Manuel.",
 };
